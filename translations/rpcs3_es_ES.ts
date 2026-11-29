@@ -1535,7 +1535,11 @@ Virtual Screen shows a flat screen in front of you.
 Virtual Screen (3D) also shows each eye its own image in games with 3D support (enable 3D Support for this).
 Full View stretches each eye&apos;s image across your whole view.
 The headset has to be connected to the same GPU that RPCS3 uses.</source>
-      <translation type="unfinished"/>
+      <translation>Muestra el juego dentro de unas gafas VR utilizando un tiempo de ejecución OpenXR, como pueda ser SteamVR o la aplicación Meta Quest Link. Es necesario usar los renderizadores de Vulkan o de OpenGL.
+Pantalla virtual mostrará una imagen plana delante de tu mirada.
+Pantalla virtual (3D) también mostrará la imagen correspondiente a cada ojo en aquellos juegos compatibles con el modo 3D (deberás activar el modo 3D).
+Todo el campo de visión estirará la imagen de cada ojo para que cubra todo tu campo de visión.
+Las gafas deben estar conectadas a la misma GPU que esté utilizando RPCS3.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="133"/>
@@ -2553,7 +2557,7 @@ Puedes ir a la &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:C
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="314"/>
       <source>The OpenXR handler uses VR controllers (for example Meta Quest, Valve Index, HTC Vive or Windows Mixed Reality controllers) through an OpenXR runtime like SteamVR or the Meta Quest Link app.&lt;br&gt;You can use both controllers as one gamepad, or each controller on its own.&lt;br&gt;The controllers only send input while the headset is in use and RPCS3 has the focus in VR (close the dashboard of your runtime). RPCS3 shows up as a VR application while this handler is selected.</source>
-      <translation type="unfinished"/>
+      <translation>El controlador OpenXR utiliza los mandos VR (por ejemplo: mandos de Meta Quest, Valve Index, HTC Vive o Windows Mixed Reality) utilizando un tiempo de ejecución OpenXR, como pueda ser SteamVR o la aplicación Meta Quest Link.&lt;br&gt;Puedes utilizar ambos mandos como si fuesen el mismo o como mandos independientes.&lt;br&gt;Los mandos transmitirán las pulsaciones únicamente cuando estés usando las gafas y RPCS3 se encuentre en primer plano dentro de la realidad virtual (cierra el panel de control de tu tiempo de ejecución). Al seleccionar este controlador, RPCS3 se mostrará como una aplicación VR.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="315"/>
@@ -4502,7 +4506,7 @@ Este cambio solo hará efecto al guardar la configuración.</translation>
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1216"/>
       <source>OpenXR (VR Controllers)</source>
       <comment>Move handler</comment>
-      <translation type="unfinished"/>
+      <translation>OpenXR (mandos de VR)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1219"/>
@@ -5378,19 +5382,19 @@ Este cambio solo hará efecto al guardar la configuración.</translation>
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1508"/>
       <source>Virtual Screen</source>
       <comment>OpenXR Render Mode</comment>
-      <translation type="unfinished"/>
+      <translation>Pantalla virtual</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1509"/>
       <source>Virtual Screen (3D)</source>
       <comment>OpenXR Render Mode</comment>
-      <translation type="unfinished"/>
+      <translation>Pantalla virtual (3D)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1510"/>
       <source>Full View</source>
       <comment>OpenXR Render Mode</comment>
-      <translation type="unfinished"/>
+      <translation>Todo el campo de visión</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1516"/>
@@ -10285,7 +10289,7 @@ Asunto:</translation>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="261"/>
       <source>OpenXR Render Mode</source>
       <comment>Video</comment>
-      <translation type="unfinished"/>
+      <translation>Modo de renderizado de OpenXR</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="262"/>
@@ -14544,7 +14548,7 @@ La configuración seleccionada ha pasado a ser «%1».</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2434"/>
       <source>OpenXR</source>
-      <translation type="unfinished"/>
+      <translation>OpenXR</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2437"/>
@@ -14599,22 +14603,22 @@ La configuración seleccionada ha pasado a ser «%1».</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2467"/>
       <source>OpenXR Controllers (both hands)</source>
-      <translation type="unfinished"/>
+      <translation>Mandos de OpenXR (ambos)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2468"/>
       <source>OpenXR Left Controller</source>
-      <translation type="unfinished"/>
+      <translation>Mando izquierdo de OpenXR</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2469"/>
       <source>OpenXR Right Controller</source>
-      <translation type="unfinished"/>
+      <translation>Mando derecho de OpenXR</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2470"/>
       <source>OpenXR #%0</source>
-      <translation type="unfinished"/>
+      <translation>OpenXR %0</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2475"/>
@@ -17731,7 +17735,7 @@ Si quieres confirmar, escribe tu nombre de usuario en el cuadro de debajo y haz 
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="603"/>
       <source>VR Headset (OpenXR)</source>
-      <translation type="unfinished"/>
+      <translation>Gafas de VR (OpenXR)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="635"/>
