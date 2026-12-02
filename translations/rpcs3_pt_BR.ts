@@ -1585,7 +1585,7 @@ Purely a debugging option, you don&apos;t stand to gain anything by enabling thi
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="139"/>
       <source>Renders native HUD within the game window that can interact with game controllers.</source>
-      <translation type="unfinished"/>
+      <translation>Renderiza um HUD nativo na janela do jogo, a qual pode interagir com os controles de videogame.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="143"/>
@@ -1747,7 +1747,7 @@ Atualmente, isso pode não funcionar todas as vezes.</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="168"/>
       <source>Shows the Qt On-Screen-Keyboard instead of the native overlay.</source>
-      <translation type="unfinished"/>
+      <translation>Exibe o Teclado na Tela Qt em vez da sobreposição nativa.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="169"/>
@@ -8902,7 +8902,7 @@ Por favor, aguarde...</translation>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="56"/>
       <source>Hold to skip</source>
       <comment>Message Dialog</comment>
-      <translation type="unfinished"/>
+      <translation>Segure para pular</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="57"/>
@@ -18340,7 +18340,7 @@ Para confirmar, digite seu nome de usuário abaixo e clique em &quot;Sim&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3341"/>
       <source>Use Qt On-Screen-Keyboard</source>
-      <translation type="unfinished"/>
+      <translation>Utilizar Teclado na Tela Qt</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3367"/>
@@ -18747,7 +18747,7 @@ Para confirmar, digite seu nome de usuário abaixo e clique em &quot;Sim&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4663"/>
       <source>Render Native User Interface</source>
-      <translation type="unfinished"/>
+      <translation>Renderizar Interface de Usuário Nativa</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4670"/>
