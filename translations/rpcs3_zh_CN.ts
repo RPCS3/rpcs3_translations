@@ -1143,30 +1143,36 @@ Values above 100% might reduce the audio quality.</source>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="77"/>
+      <source>Controls the volume of your microphone as heard by other players in voice chat.
+Values above 100% might cause clipping.</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="78"/>
       <source>Enables audio buffering, which reduces crackle/stutter but increases audio latency.</source>
       <translation>启用音频缓冲，这会减少爆音/卡顿，但会增加音频延迟。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="78"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="79"/>
       <source>Target buffer duration in milliseconds.
 Higher values make the buffering algorithm&apos;s job easier, but may introduce noticeable audio latency.</source>
       <translation>目标缓冲区持续时间（毫秒）。
 值越高，缓冲算法的工作越轻松，但可能导致明显的音频延迟。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="79"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="80"/>
       <source>Enables time stretching - requires buffering to be enabled.
 Reduces crackle/stutter further, but may cause a very noticeable reduction in audio quality on slower CPUs.</source>
       <translation>启用时间拉伸功能——需要启用缓冲。
 可进一步减少爆音/卡顿，但在较慢的 CPU 上可能会导致音频质量明显下降。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="80"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="81"/>
       <source>Buffer fill level (in percentage) below which time stretching will start.</source>
       <translation>缓冲填充水平（百分比），低于此值时将开始时间拉伸。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="81"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="82"/>
       <source>Standard should be used for most games.
 SingStar emulates a SingStar device and should be used with SingStar games.
 Real SingStar should only be used with a REAL SingStar device with SingStar games.
@@ -1177,19 +1183,19 @@ Rocksmith should be used with a Rocksmith dongle.</source>
 “摇滚史密斯”需要搭配 Rocksmith 加密狗使用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="85"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="86"/>
       <source>Interpreter (slow). Try this if PPU Recompiler (LLVM) doesn&apos;t work.</source>
       <translation>解释器（慢）。
 如果 PPU 解释器的重编译器（LLVM）无法运行，可尝试此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="86"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="87"/>
       <source>Alternative interpreter (slow). May be faster than static interpreter. Try this if PPU Recompiler (LLVM) doesn&apos;t work.</source>
       <translation>备用解释器（慢）。
 可能比静态解释器更快。如果 PPU 解释器的重编译器（LLVM）无法运行，可尝试此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="87"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="88"/>
       <source>Recompiles and caches the game&apos;s PPU code using the LLVM Recompiler once before running it for the first time.
 This is by far the fastest option and should always be used.
 Should you face compatibility issues, fall back to one of the Interpreters and retry.
@@ -1200,7 +1206,7 @@ If unsure, use this option.</source>
 如果不确定，请使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="88"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="89"/>
       <source>Searches the game&apos;s directory and precompiles extra PPU and SPU modules during boot.
 If disabled, these modules will only be compiled when needed. Depending on the game, this might interrupt the gameplay unexpectedly and possibly frequently.
 Only disable this if you want to get ingame more quickly.</source>
@@ -1209,19 +1215,19 @@ Only disable this if you want to get ingame more quickly.</source>
 仅在希望更快进入游戏时才禁用此项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="89"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="90"/>
       <source>Interpreter (slow). Try this if SPU Recompiler (LLVM) doesn&apos;t work.</source>
       <translation>解释器（慢）。
 如果 SPU 解释器的重编译器（LLVM）无法工作，可以尝试此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="90"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="91"/>
       <source>Alternative interpreter (slow). May be faster than static interpreter. Try this if SPU Recompiler (LLVM) doesn&apos;t work.</source>
       <translation>替代解释器（慢）。
 可能比静态解释器更快。如果 SPU 重编译器（LLVM）无法运行，可尝试此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="91"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="92"/>
       <source>Recompiles the game&apos;s SPU code using the ASMJIT Recompiler.
 This is the fast option with very good compatibility.
 If unsure, use this option.</source>
@@ -1230,7 +1236,7 @@ If unsure, use this option.</source>
 如果不确定，请使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="92"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="93"/>
       <source>Recompiles and caches the game&apos;s SPU code using the LLVM Recompiler before running which adds extra start-up time.
 This is the fastest option with very good compatibility.
 If you experience issues, use the ASMJIT Recompiler.</source>
@@ -1239,7 +1245,7 @@ If you experience issues, use the ASMJIT Recompiler.</source>
 如果你遇到问题，请使用 ASMJIT 重编译器。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="93"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="94"/>
       <source>Control accuracy to SPU float vectors processing.
 Fixes bugs in various games at the cost of performance.
 This setting is only applied when SPU Decoder is set to Dynamic or LLVM.</source>
@@ -1248,7 +1254,7 @@ This setting is only applied when SPU Decoder is set to Dynamic or LLVM.</source
 此设置仅在 SPU 解码器设为动态（Dynamic）或 LLVM 时生效。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="94"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="95"/>
       <source>Control how RPCS3 utilizes the threads of your system.
 Each option heavily depends on the game and on your CPU. It&apos;s recommended to try each option to find out which performs the best.
 Changing the thread scheduler is not supported on CPUs with less than 12 threads.</source>
@@ -1257,7 +1263,7 @@ Changing the thread scheduler is not supported on CPUs with less than 12 threads
 在线程数少于 12 的 CPU 上，不支持更改线程调度程序。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="95"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="96"/>
       <source>Try to detect loop conditions in SPU kernels and use them as scheduling hints.
 Improves performance and reduces CPU usage.
 May cause severe audio stuttering in rare cases.</source>
@@ -1266,14 +1272,14 @@ May cause severe audio stuttering in rare cases.</source>
 在极少数情况下，可能会导致严重的音频卡顿。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="96"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="97"/>
       <source>This option controls the SPU analyser, particularly the size of compiled units. The Mega and Giga modes may improve performance by tying smaller units together, decreasing the number of compiled units but increasing their size.
 Use the Safe mode for maximum compatibility.</source>
       <translation>此选项控制 SPU 分析器，尤其是编译单元的大小。“巨大”（Mega）和“极大”（Giga）模式可通过合并较小的单元来减少编译单元数量、增大单个单元尺寸，从而可能提升性能。 
 如需最高兼容性，请使用“安全”（Safe）模式。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="97"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="98"/>
       <source>Some SPU stages are sensitive to race conditions and allowing a limited number at a time helps alleviate performance stalls.
 Setting this to a smaller value might improve performance and reduce stuttering in some games.
 Leave this on auto if performance is negatively affected when setting a small value.</source>
@@ -1282,7 +1288,7 @@ Leave this on auto if performance is negatively affected when setting a small va
 若设置较小值后性能下降，请将选项保持为自动。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="98"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="99"/>
       <source>Reduces CPU usage and power consumption, improving battery life on mobile devices. (0 means disabled)
 Higher values cause a more pronounced effect, but may cause audio or performance issues. A value of 50 or less is recommended.
 This option forces an FPS limit because it&apos;s active when framerate is stable.
@@ -1293,7 +1299,7 @@ The lighter the game is on the hardware, the more power is saved by it. (until t
 游戏对硬件负载越轻，该功能节省的电量就越多（直至达到抢占计数上限）。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="99"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="100"/>
       <source>Give PPUs an execution advantage when the SPUs are using reservations.
 This setting is recommended only for a few game for improving performance.
 DO NOT use it without being advised to due to potential performance degradation.</source>
@@ -1302,7 +1308,7 @@ DO NOT use it without being advised to due to potential performance degradation.
 未经建议不要使用因为可能会导致性能下降。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="100"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="101"/>
       <source>Accurately emulates SPU reservations.
 Disabling it can greatly improve performance.
 Stability may be compromised in some games but not in others, disable only if advised.</source>
@@ -1311,19 +1317,19 @@ Stability may be compromised in some games but not in others, disable only if ad
 有些游戏可能会因此不稳定但有的游戏不会,只有在建议时才关闭。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="101"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="102"/>
       <source>Compensate for hardware MMIO SPU performance not having thread delays by slowing down PPU instead.
 Enable only if advised.</source>
       <translation>通过放慢 PPU 来弥补硬件 MMIO SPU 执行没有线程延迟的问题。
 仅在建议时启用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="105"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="106"/>
       <source>Leave this enabled unless you are a developer.</source>
       <translation>除非你是开发人员，否则请保持选项启用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="106"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="107"/>
       <source>Creates PPU logs.
 Only useful to developers.
 Never use this.</source>
@@ -1332,7 +1338,7 @@ Never use this.</source>
 请勿使用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="107"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="108"/>
       <source>Creates SPU logs.
 Only useful to developers.
 Never use this.</source>
@@ -1341,7 +1347,7 @@ Never use this.</source>
 请勿使用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="108"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="109"/>
       <source>Creates MFC logs.
 Only useful to developers.
 Never use this.</source>
@@ -1350,60 +1356,60 @@ Never use this.</source>
 请勿使用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="109"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="110"/>
       <source>Sets special MXCSR flags to debug errors in SSE operations.
 Accelerates PPU performance at the cost of accuracy.</source>
       <translation>设置特殊的 MXCSR 标志以调试 SSE 操作中的错误。
 通过牺牲精度为代价提升 PPU 性能。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="110"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="111"/>
       <source>Accurately set Saturation Bit values in PPU backends.
 If unsure, do not modify this setting.</source>
       <translation>准确设置 PPU 后端的饱和位（Saturation Bit）值。
 如果不确定，请不要修改此设置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="111"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="112"/>
       <source>Respect Non-Java Mode Bit values for vector ops in PPU backends.
 If unsure, do not modify this setting.</source>
       <translation>避免破坏 PPU 后端向量操作的非 Java 模式位值。
 如果不确定，请勿修改此设置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="112"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="113"/>
       <source>Accurately set NaN results in vector instructions in PPU backends.
 If unsure, do not modify this setting.</source>
       <translation>精确设置 PPU 后端的向量指令中的 NaN 结果。
 如果不确定，请勿修改此设置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="113"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="114"/>
       <source>Accurately set FPCC Bits in PPU backends.
 If unsure, do not modify this setting.</source>
       <translation>准确设置 PPU 后端的 FPCC 比特位。
 如果不确定，请勿修改此设置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="114"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="115"/>
       <source>Accurately processes PPU DCBZ instruction.
 In addition, when combined with Accurate SPU DMA, SPU PUT cache line accesses will be processed atomically.</source>
       <translation>精确处理 PPU DCBZ 指令。
 此外，当与精确的 SPU DMA 同时使用时，SPU 对缓存行的访问将被自动处理。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="115"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="116"/>
       <source>Forces delaying any odd MFC command, waits for at least 2 pending commands to execute them in a random order.
 Severely degrades performance! If unsure, don&apos;t use this option.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="116"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="117"/>
       <source>Allows to hook some functions like &apos;memcpy&apos; replacing them with high-level implementations. May do nothing or break things. Experimental.</source>
       <translation>允许挂钩（hook）某些函数（如“memcpy”），并将其替换为高级实现。可能无效，也可能导致故障。属实验性功能。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="117"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="118"/>
       <source>Enables use of classic OpenGL buffers which allows capturing tools to work with RPCS3 e.g RenderDoc.
 Also allows Vulkan to use debug markers for nicer Renderdoc captures.
 If unsure, don&apos;t use this option.</source>
@@ -1412,7 +1418,7 @@ If unsure, don&apos;t use this option.</source>
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="118"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="119"/>
       <source>Only useful when debugging differences in GPU hardware.
 Not necessary for average users.
 If unsure, don&apos;t use this option.</source>
@@ -1421,7 +1427,7 @@ If unsure, don&apos;t use this option.</source>
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="119"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="120"/>
       <source>Enables the selected API&apos;s inbuilt debugging functionality.
 Will cause severe performance degradation especially with Vulkan.
 Only useful to developers.
@@ -1432,14 +1438,14 @@ If unsure, don&apos;t use this option.</source>
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="120"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="121"/>
       <source>Provides a graphical overlay of various debugging information.
 If unsure, don&apos;t use this option.</source>
       <translation>提供各种调试信息的图形叠加层。
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="121"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="122"/>
       <source>Provides a graphical overlay with pad input values for player 1.
 This is only shown if the debug overlay is disabled.
 If unsure, don&apos;t use this option.</source>
@@ -1448,7 +1454,7 @@ If unsure, don&apos;t use this option.</source>
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="122"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="123"/>
       <source>Provides a graphical overlay with mouse input values.
 This is only shown if the other debug overlays are disabled.
 If unsure, don&apos;t use this option.</source>
@@ -1457,21 +1463,21 @@ If unsure, don&apos;t use this option.</source>
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="123"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="124"/>
       <source>Dump game shaders to file. Only useful to developers.
 If unsure, don&apos;t use this option.</source>
       <translation>将游戏着色器输出到文件中。仅对开发者有用。
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="124"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="125"/>
       <source>Disables running occlusion queries. Minor to moderate performance boost.
 Might introduce issues with broken occlusion e.g missing geometry and extreme pop-in.</source>
       <translation>禁用运行遮挡查询。可以提升轻微到中等性能。
 可能会引入遮挡问题，例如缺失几何形状和极端场景闪烁现象。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="125"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="126"/>
       <source>Controls how RPCS3 resolves render targets where color and depth alias the same memory. Auto is recommended for most games.
 · Auto is the existing behavior, biased toward depth.
 · Prefer Color keeps the color binding when color-write is enabled and depth-write is not. Fixes missing geometry in some deferred renderers (e.g. Starhawk) at the cost of skipping depth test for that draw.
@@ -1482,14 +1488,14 @@ Might introduce issues with broken occlusion e.g missing geometry and extreme po
 · 优先深度目前与自动相同。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="126"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="127"/>
       <source>Disables all video output and PS3 graphical rendering.
 Its only use case is to evaluate performance on CELL for development.</source>
       <translation>禁用所有视频输出和 PS3 图形渲染。
 此选项唯一的使用场景是在开发过程中评估 CELL 上的性能。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="127"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="128"/>
       <source>Forces emulation of all blit and image manipulation operations on the CPU.
 Requires &apos;Write Color Buffers&apos; option to also be enabled in most cases to avoid missing graphics.
 Significantly degrades performance but is more accurate in some cases.
@@ -1500,29 +1506,29 @@ This setting overrides the &apos;GPU texture scaling&apos; option.</source>
 此设置会覆盖“GPU 纹理缩放”（GPU texture scaling）选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="128"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="129"/>
       <source>Disables the custom Vulkan memory allocator and reverts to direct calls to VkAllocateMemory/VkFreeMemory.</source>
       <translation>禁用自定义的 Vulkan 内存分配器，改回直接调用 VkAllocateMemory/VkFreeMemory。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="129"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="130"/>
       <source>Disables RSX FIFO optimizations completely. Draws are processed as they are received by the DMA puller.</source>
       <translation>完全禁用 RSX FIFO 优化。绘制命令将按照 DMA 拉取器接收到的顺序进行处理。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="130"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="131"/>
       <source>Force all texture transfer, scaling and conversion operations on the GPU.
 May cause texture corruption in some cases.</source>
       <translation>强制在 GPU 上执行所有纹理传输、缩放和转换操作。
 在某些情况下可能会导致纹理损坏。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="131"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="132"/>
       <source>Forces texture flushing even in situations where it is not necessary/correct. Known to cause visual artifacts, but useful for debugging certain texture cache issues.</source>
       <translation>强制执行纹理刷新，即使在无需或不应刷新的情况下也是如此。已知会导致画面异常，但有助于调试某些纹理缓存问题。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="132"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="133"/>
       <source>Shows the game in a VR headset through an OpenXR runtime like SteamVR or the Meta Quest Link app. Requires the Vulkan or OpenGL renderer.
 Virtual Screen shows a flat screen in front of you.
 Virtual Screen (3D) also shows each eye its own image in games with 3D support (enable 3D Support for this).
@@ -1531,7 +1537,7 @@ The headset has to be connected to the same GPU that RPCS3 uses.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="133"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="134"/>
       <source>Sets the 3D stereo rendering mode (only available in custom configurations with a default resolution of 720p).
 Anaglyph uses different colors for each eye, which can then be filtered with certain glasses.
 Side-by-Side is more commonly supported by VR viewer apps.
@@ -1542,52 +1548,52 @@ Over-Under is closer to the native stereo output, but less commonly supported.</
 上下格式（Over-Under）：更接近原生立体输出格式，但支持较少。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="134"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="135"/>
       <source>When enabled, PPU atomic operations will operate on entire cache line data, as opposed to a single 64bit block of memory when disabled.
 Numerical values control whether or not to enable the accurate version based on the atomic operation&apos;s length.</source>
       <translation>启用后，PPU 原子操作将对整个高速缓存行数据进行操作，禁用时，则仅对单个 64 位内存块进行操作。
 数值根据原子操作的长度来控制是否启用精确版本。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="135"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="136"/>
       <source>Measure certain events and print a chart after the emulator is stopped. Don&apos;t enable if not asked to.</source>
       <translation>模拟器停止后，统计指定事件并生成图表。如果没有被要求，请勿启用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="136"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="137"/>
       <source>Affects maximum amount of PPU threads running concurrently, the value of 1 has very low compatibility with games.
 2 is the default, if unsure do not modify this setting.</source>
       <translation>影响同时运行的 PPU 线程最大数量，设为 1 时与游戏的兼容性极低。
 默认值为 2，如果不确定，请勿修改此设置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="137"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="138"/>
       <source>Disables use of hardware-native color-space remapping formats such as _sRGB and _SNORM suffixes.
 Disabling this option increases accuracy compared to PS3 but can also introduce some noise due to how the software emulation works.</source>
       <translation>禁用硬件原生色彩空间重映射格式的使用，例如带有 _sRGB 和 _SNORM 后缀的格式。
 与 PS3 相比，禁用此选项可提高精度，但由于软件模拟的工作方式，也可能会引入一些噪点。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="138"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="139"/>
       <source>Force use of programmable blending for backends that support the feature.
 Purely a debugging option, you don&apos;t stand to gain anything by enabling this.</source>
       <translation>强制对支持该功能的后端使用可编程混合。
 这纯粹是一个调试选项,开启它对您没有任何好处。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="139"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="140"/>
       <source>Renders native HUD within the game window that can interact with game controllers.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="143"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="144"/>
       <source>Activate Feral Interactive&apos;s GameMode.
 This is a series of CPU and GPU optimizations and can potentially benefit game performance on some systems.</source>
       <translation>启用 Feral Interactive 的 GameMode。
 这是一系列 CPU 与 GPU 的优化措施，在某些系统上可潜在地提升游戏性能。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="144"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="145"/>
       <source>This requires Feral Interactive&apos;s GameMode to be installed.
 GameMode is a series of CPU and GPU optimizations and can potentially benefit game performance on some systems.
 To install GameMode for your specific Linux distribution, go to the GitHub page:https://github.com/FeralInteractive/gamemode.</source>
@@ -1596,12 +1602,12 @@ GameMode 是一系列 CPU 与 GPU 的优化措施，在某些系统上可潜在�
 要为您的特定 Linux 发行版安装 GameMode，请访问 GitHub 页面：https://github.com/FeralInteractive/gamemode。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="145"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="146"/>
       <source>Automatically close RPCS3 when closing a game, or when a game closes itself.</source>
       <translation>关闭游戏或当游戏自己关闭时，自动关闭 RPCS3。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="146"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="147"/>
       <source>Automatically pause emulation when RPCS3 loses its focus or the application is inactive in order to save power and reduce CPU usage.
 Do note that emulation pausing in general is not perfect and may not be compatible with all games.
 Although it currently also pauses gameplay, it is not recommended to rely on it as this behavior may be changed in the future and it is not the purpose of this setting.</source>
@@ -1610,19 +1616,19 @@ Although it currently also pauses gameplay, it is not recommended to rely on it 
 尽管它目前也会暂停游戏进程，但不建议依赖此行为，因为该行为将来可能会更改，而且，这也不是此设置的设计目的。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="147"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="148"/>
       <source>Automatically puts the game window in fullscreen.
 Double click on the game window or press Alt+Enter to toggle fullscreen and windowed mode.</source>
       <translation>自动将游戏窗口设置为全屏模式。
 双击游戏窗口或按下 Alt+Enter 键在全屏和窗口模式之间切换。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="148"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="149"/>
       <source>Automatically opens Big Picture Mode&apos;s controller-friendly game grid when RPCS3 starts.</source>
       <translation>在启动 RPCS3 时自动打开大屏模式中对手柄有害的游戏网格。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="149"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="150"/>
       <source>Prevent the display from sleeping while a game is running.
 This requires the org.freedesktop.ScreenSaver D-Bus service on Linux.
 This option will be disabled if the current platform does not support display sleep control.</source>
@@ -1630,38 +1636,38 @@ This option will be disabled if the current platform does not support display sl
 在 Linux 系统上需要启用 org.freedesktop.ScreenSaver D-Bus 服务。如果当前平台不支持显示睡眠控制，则此选项将被禁用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="150"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="151"/>
       <source>Configure the game window title.
 Changing this and/or adding the framerate may cause buggy or outdated recording software to not notice RPCS3.</source>
       <translation>设置游戏窗口标题。
 更改此设置或添加帧率，可能会导致错误或使过时的录制软件无法发现 RPCS3。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="151"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="152"/>
       <source>Automatically resizes the game window on boot.
 This does not change the internal game resolution.</source>
       <translation>在启动时自动调整游戏窗口大小。
 这不会改变游戏的内部分辨率。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="152"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="153"/>
       <source>Show trophy pop-ups when a trophy is unlocked.</source>
       <translation>解锁奖杯时显示奖杯弹窗。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="153"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="154"/>
       <source>Show RPCN friend list pop-ups.</source>
       <translation>显示 RPCN 好友列表弹窗。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="154"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="155"/>
       <source>Disables the activation of fullscreen mode per double-click while the game screen is active.
 Check this if you want to play with mouse and keyboard (for example with UCR).</source>
       <translation>禁用在游戏画面处于活动状态时通过双击激活全屏模式的功能。
 如果你打算使用鼠标和键盘进行游戏（例如配合 UCR），请勾选此项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="155"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="156"/>
       <source>Disables keyboard hotkeys such as Ctrl+S, Ctrl+E, Ctrl+R, Ctrl+P while the game screen is active.
 This does not include Ctrl+L (hide and lock mouse) and Alt+Enter (toggle fullscreen).
 Check this if you want to play with mouse and keyboard.</source>
@@ -1670,7 +1676,7 @@ Check this if you want to play with mouse and keyboard.</source>
 如果你打算使用鼠标和键盘进行游戏，请勾选此项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="156"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="157"/>
       <source>Limits the maximum number of threads used for the initial PPU and SPU module compilation.
 Lower this in order to increase performance of other open applications.
 The default uses all available threads.</source>
@@ -1679,83 +1685,83 @@ The default uses all available threads.</source>
 默认使用所有可用线程。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="157"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="158"/>
       <source>Shows the mouse cursor when the fullscreen mode is active.
 Currently this may not work every time.</source>
       <translation>当全屏模式激活时显示鼠标光标。
 目前此功能可能并非每次都能生效。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="158"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="159"/>
       <source>Locks the mouse cursor to the center when the fullscreen mode is active.</source>
       <translation>当全屏模式激活时，将鼠标光标锁定在中心位置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="159"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="160"/>
       <source>Hides the mouse cursor if no mouse movement is detected for the configured time.</source>
       <translation>如果在设定的时间内未检测到鼠标移动，则隐藏鼠标光标。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="160"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="161"/>
       <source>Shows &apos;Compiling shaders&apos; hint using the native overlay.</source>
       <translation>使用原生叠加层显示“正在编译着色器”提示。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="161"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="162"/>
       <source>Shows &apos;Compiling PPU modules&apos; hint using the native overlay.</source>
       <translation>使用原生叠加层显示“正在编译 PPU 模块”提示。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="162"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="163"/>
       <source>Shows autosave/autoload hint using the native overlay.</source>
       <translation>使用原生叠加层显示“自动保存/自动加载”提示。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="163"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="164"/>
       <source>Shows pressure intensity toggle hint using the native overlay.</source>
       <translation>使用原生叠加层显示“压力感应强度切换”提示。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="164"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="165"/>
       <source>Shows analog limiter toggle hint using the native overlay.</source>
       <translation>使用原生叠加层显示“模拟输入限制器切换”提示。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="165"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="166"/>
       <source>Shows mouse and keyboard toggle hint using the native overlay.</source>
       <translation>显示鼠标和键盘切换提示，使用原生覆盖层。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="166"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="167"/>
       <source>Shows fatal error hints using the native overlay.</source>
       <translation>使用原生叠加层显示“致命错误”提示。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="167"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="168"/>
       <source>Shows screenshot and recording hints using the native overlay.</source>
       <translation>使用原生叠加层显示截图和录制提示。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="168"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="169"/>
       <source>Shows the Qt On-Screen-Keyboard instead of the native overlay.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="169"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="170"/>
       <source>Enables use of recursive scan on subfolders when scanning games from the selected folder.
 When disabled, games are scanned only on the selected folder.</source>
       <translation>启用在扫描所选文件夹中的游戏时对子文件夹进行递归扫描。
 禁用时,游戏仅在所选文件夹中扫描。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="170"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="171"/>
       <source>Enables recording with overlays.
 This also affects screenshots.</source>
       <translation>启用录制时保留叠加层功能。
 此设置同样影响截图操作。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="171"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="172"/>
       <source>When enabled, opening the home menu will also pause emulation.
 While most games pause themselves while the home menu is shown, some do not.
 In that case it can be helpful to pause the emulation whenever the home menu is open.</source>
@@ -1764,47 +1770,47 @@ In that case it can be helpful to pause the emulation whenever the home menu is 
 在这种情况下，每当主页菜单打开时暂停模拟可能会有所帮助。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="172"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="173"/>
       <source>Play music during boot sequence if available.</source>
       <translation>如果可用,在启动过程中播放音乐。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="174"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="175"/>
       <source>Enables or disables the performance overlay.</source>
       <translation>启用或禁用性能叠加层。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="175"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="176"/>
       <source>Enables or disables the framerate graph.</source>
       <translation>启用或禁用帧率曲线。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="176"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="177"/>
       <source>Enables or disables the frametime graph.</source>
       <translation>启用或禁用帧时间曲线。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="177"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="178"/>
       <source>Sets the amount of datapoints used in the framerate graph.</source>
       <translation>设置帧率曲线中使用的数据点数量。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="178"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="179"/>
       <source>Sets the amount of datapoints used in the frametime graph.</source>
       <translation>设置帧时间曲线中使用的数据点数量。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="179"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="180"/>
       <source>Sets the on-screen position (quadrant) of the performance overlay.</source>
       <translation>设置性能叠加层的屏上（on-screen）位置（象限）。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="180"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="181"/>
       <source>Controls the amount of information displayed on the performance overlay.</source>
       <translation>控制性能叠加层中显示的信息数量。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="181"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="182"/>
       <source>Sets the time interval in which the performance overlay is being updated (measured in milliseconds).
 Setting this to 16 milliseconds will refresh the performance overlay at roughly 60Hz.
 The performance overlay refresh rate does not affect the frame graph statistics and can only be as fast as the current game allows.</source>
@@ -1813,70 +1819,70 @@ The performance overlay refresh rate does not affect the frame graph statistics 
 叠加图层的刷新率不会影响帧速率图的统计。图层刷新率最高只能与当前游戏所允许的速度一样。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="182"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="183"/>
       <source>Sets the font size of the performance overlay (measured in pixels).</source>
       <translation>设置性能叠加层的字体大小 (以像素为单位)。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="183"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="184"/>
       <source>Sets the opacity of the performance overlay (measured in %).</source>
       <translation>设置性能叠加层的透明度 (单位 %)。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="184"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="185"/>
       <source>Sets the horizontal distance to the screen border relative to the screen quadrant (measured in %).</source>
       <translation>设置屏幕边缘相对于屏幕象限的水平距离(以百分比表示)。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="185"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="186"/>
       <source>Sets the vertical distance to the screen border relative to the screen quadrant (measured in %).</source>
       <translation>设置屏幕边缘相对于屏幕象限的垂直距离(以百分比表示)。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="186"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="187"/>
       <source>Centers the performance overlay horizontally and overrides the horizontal margin.</source>
       <translation>将性能叠加层水平居中，并覆盖水平边距。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="187"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="188"/>
       <source>Centers the performance overlay vertically and overrides the vertical margin.</source>
       <translation>将性能叠加层垂直居中，并覆盖垂直边距。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="188"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="189"/>
       <source>Position overlay relative to the full window surface, enabling placement outside game&apos;s render area.</source>
       <translation>将叠加层相对于整个窗口表面定位,使其能够放置在游戏的渲染区域之外。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="190"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="191"/>
       <source>Shows a background image during the native shader loading dialog/loading screen.
 By default the used image will be &lt;gamedir&gt;/PS3_GAME/PIC1.PNG.</source>
       <translation>显示原生着色器加载对话框/加载屏幕时的背景图像。
 默认使用的图像路径为 &lt;gamedir&gt;/PS3_GAME/PIC1.PNG。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="191"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="192"/>
       <source>Changes the background image darkening effect strength of the native shader loading dialog.
 This may be used to improve readability and/or aesthetics.</source>
       <translation>更改本机着色器加载期间显示的背景图片的暗化效果强度。
 此选项用来改善文字可读性或界面美观度。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="192"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="193"/>
       <source>Changes the background image blur effect strength of the native shader loading dialog.
 This may be used to improve readability and/or aesthetics.</source>
       <translation>更改原生着色器加载对话框的背景图像的模糊效果强度。
 此选项用来改善文字可读性或界面美观度。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="196"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="197"/>
       <source>Vulkan is the fastest renderer. OpenGL is the most accurate renderer.
 If unsure, use Vulkan. Should you have any compatibility issues, fall back to OpenGL.</source>
       <translation>Vulkan是最快的渲染器，OpenGL是最精确的渲染器。
 如果不确定，使用Vulkan。如有兼容性问题，请切换至OpenGL。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="197"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="198"/>
       <source>This setting will be ignored if the Resolution Scale is set to anything other than 100%!
 Leave this on 1280x720. Every PS3 game is compatible with this resolution.
 Only use 1920x1080 if the game supports it.
@@ -1887,19 +1893,19 @@ Rarely due to emulation bugs some games will only render at low resolutions like
 少数情况下，由于模拟器出错，一些游戏只能在低分辨率 (480p) 下渲染。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="198"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="199"/>
       <source>On multi GPU systems select which GPU to use in RPCS3 when using Vulkan.
 This is not needed when using OpenGL.</source>
       <translation>在多GPU系统中，当使用Vulkan时，在RPCS3中选择要使用的GPU。
 这在使用OpenGL时不需要。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="199"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="200"/>
       <source>Leave this on 16:9 unless you have a 4:3 monitor.</source>
       <translation>除非你有4:3的显示器，否则请将设置保持为16:9。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="200"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="201"/>
       <source>Off is the fastest option.
 Using the frame limiter will add extra overhead and slow down the game. However, some games will crash if the framerate is too high.
 PS3 native should only be used if Auto is not working correctly as it can introduce frame-pacing issues.
@@ -1912,7 +1918,7 @@ Experienced users with need of other frame limits should use the setting &quot;S
 需要自定义其他帧率限制的专业用户，可以在配置文件中启用二级帧率限制设置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="201"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="202"/>
       <source>Emulate PS3 multisampling layout.
 Can fix some otherwise difficult to solve graphics glitches.
 Low to moderate performance hit depending on your GPU hardware.</source>
@@ -1921,7 +1927,7 @@ Low to moderate performance hit depending on your GPU hardware.</source>
 对性能有低到中等程度的影响，具体取决于您的 GPU 。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="202"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="203"/>
       <source>Higher values increase sharpness of textures on sloped surfaces at the cost of GPU resources.
 Modern GPUs can handle this setting just fine, even at 16x.
 Keep this on Automatic if you want to use the original setting used by a real PS3.</source>
@@ -1930,7 +1936,7 @@ Keep this on Automatic if you want to use the original setting used by a real PS
 如果要使用真实 PS3 的原生设置，请将此项保持在“自动”。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="203"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="204"/>
       <source>Scales the game&apos;s resolution by the given percentage.
 The base resolution is always 1280x720.
 Set this value to 100% if you want to use the normal Resolution options.
@@ -1941,7 +1947,7 @@ Values below 100% will usually not improve performance.</source>
 数值低于 100% 通常不会提高性能。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="204"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="205"/>
       <source>Only framebuffers greater than this size will be upscaled.
 Increasing this value might fix problems with missing graphics when upscaling, especially when Write Color Buffers is enabled.
 If unsure, don&apos;t change this option.</source>
@@ -1950,7 +1956,7 @@ If unsure, don&apos;t change this option.</source>
 如果不确定，不要更改此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="205"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="206"/>
       <source>Enable this option if you get missing graphics or broken lighting ingame.
 Might degrade performance and introduce stuttering in some cases.
 Required for Demon&apos;s Souls.</source>
@@ -1959,7 +1965,7 @@ Required for Demon&apos;s Souls.</source>
 运行《恶魔之魂》需要开启此项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="206"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="207"/>
       <source>Enables vertical synchronization to eliminate tearing.
 Adaptive Mode - Prefers keeping up performance. It may skip frames or even tear to avoid reducing the game&apos;s framerate.
 Full Mode - No tearing allowed even if performance is reduced. This mode will by default limit your framerate to the display&apos;s refresh rate unless overriden in the driver control panel.</source>
@@ -1968,7 +1974,7 @@ Full Mode - No tearing allowed even if performance is reduced. This mode will by
 完整模式 - 即使性能下降也绝不允许画面撕裂。该模式默认会将帧率限制为显示器的刷新率,除非在显卡驱动控制面板中另行覆盖设置。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="207"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="208"/>
       <source>Enforces strict compliance to the API specification.
 Might result in degraded performance in some games.
 Can resolve rare cases of missing graphics and flickering.
@@ -1979,12 +1985,12 @@ If unsure, don&apos;t use this option.</source>
 如果不确定，请不要使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="208"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="209"/>
       <source>Overrides the aspect ratio and stretches the image to the full display area.</source>
       <translation>覆盖“宽高比”选项，并将图像拉伸到整个显示区域。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="209"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="210"/>
       <source>Offloads some RSX operations to a secondary thread.
 Improves performance for high-core processors.
 May cause slowdown in weaker CPUs due to the extra worker thread load.</source>
@@ -1993,7 +1999,7 @@ May cause slowdown in weaker CPUs due to the extra worker thread load.</source>
 由于额外的工作线程负载，可能会导致性能较弱的CPU运行速度下降。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="211"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="212"/>
       <source>Disables asynchronous shader compilation.
 Fixes missing graphics while shaders are compiling but introduces severe stuttering or lag.
 Use this if you do not want to deal with graphics pop-in, or for testing before filing any bug reports.</source>
@@ -2002,40 +2008,40 @@ Use this if you do not want to deal with graphics pop-in, or for testing before 
 如果您不想遇到图形突然弹出的情况，或者在提交任何错误报告前进行测试，请使用此功能。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="212"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="213"/>
       <source>If a shader is not found in the cache, nothing will be rendered for this shader until it has compiled.
 You may experience graphics pop-in.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="213"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="214"/>
       <source>This is the recommended option.
 Hybrid rendering mode.
 If a shader is not found in the cache, the interpreter will be used to render approximated graphics for this shader until it has compiled.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="214"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="215"/>
       <source>All rendering is handled by the interpreter with no attempt to compile native shaders.
 This mode is very slow and experimental.</source>
       <translation>所有渲染都由解释器处理，不尝试编译原生着色器。
 此模式速度很慢且处于试验阶段。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="215"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="216"/>
       <source>Number of threads to use for the shader compiler backend.
 Only has an impact when shader mode is set to one of the asynchronous modes.</source>
       <translation>用于着色器编译后端的线程数。
 仅在着色器模式设置为异步渲染、混合渲染时才起作用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="216"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="217"/>
       <source>Controls the precision level of generated shaders. Low precision generates much faster code depending on the hardware, but can sometimes generate minor visual glitches or flicker.</source>
       <translation>设置生成着色器的精确度级别。
 低精度会根据硬件使用生成速度更快的代码，但有时会产生轻微的视觉故障或闪烁。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="218"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="219"/>
       <source>Stream textures to GPU in parallel with 3D rendering using asynchronous compute.
 Can improve performance on more powerful GPUs that have spare headroom.
 Only works with Vulkan renderer and greatly benefits from having MTRSX enabled if you have a capable CPU.</source>
@@ -2044,7 +2050,7 @@ Only works with Vulkan renderer and greatly benefits from having MTRSX enabled i
 仅适用于 Vulkan 渲染模式，如果您有一个高性能的 CPU，则开启 MTRSX 将大有帮助。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="219"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="220"/>
       <source>Controls which fullscreen mode RPCS3 requests from drivers when using Vulkan renderer.
 Automatic will let the driver choose an appropriate mode, while the other options will hint the drivers on whether they should use exclusive or borderless fullscreen.
 Using Prefer borderless fullscreen option can help if you have issues with streaming RPCS3 gameplay or if your system incorrectly enables HDR mode when using fullscreen.</source>
@@ -2053,7 +2059,7 @@ Using Prefer borderless fullscreen option can help if you have issues with strea
 如果在串流输出游戏时遇到问题，或者系统在使用全屏时错误地启用了 HDR 模式，则选择“无边框全屏”选项会有所帮助。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="221"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="222"/>
       <source>Final image filtering. Nearest applies no filtering, Bilinear smooths the image, and FidelityFX Super Resolution enhances upscaled images.
 If the game is rendering at an internal resolution lower than your window resolution, FidelityFX will handle the upscale.
 FidelityFX can cause visual artifacts.
@@ -2064,12 +2070,12 @@ FidelityFX does not work with stereo 3D output for now.</source>
 开启 FSR 可能会导致视觉瑕疵。目前，FidelityFX 无法与立体 3D 输出配合使用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="222"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="223"/>
       <source>Control the sharpening strength applied by FidelityFX Super Resolution. Higher values will give sharper output but may introduce artifacts.</source>
       <translation>设置使用 FidelityFX 超分辨率锐画技术时图像的锐化强度。较高的值将提供更清晰的输出，但可能导致伪影。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="224"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="225"/>
       <source>Changes Texture sampling accuracy. (Small changes have a big effect.)
 Avoid using values outside the range of -12 to +12 if you&apos;re unsure.
 -3 to +3 is plenty for most usecases</source>
@@ -2078,7 +2084,7 @@ Avoid using values outside the range of -12 to +12 if you&apos;re unsure.
 大多数情况下 -3 到 +3 已经足够了。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="226"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="227"/>
       <source>Disable upscaling on the RSX image scaling and rotation engine (NV3089) outputs.
 This may fix some crashes and visual bugs in some games (e.g GT5, DJH2) that happen only when upscaling is being used.
 However, some games will appear as if they&apos;re running at 100% resolution regardless of the upscaling ratio used if this option is enabled.</source>
@@ -2087,7 +2093,7 @@ However, some games will appear as if they&apos;re running at 100% resolution re
 但是,如果启用此选项会导致某些游戏不管使用了什么放大比例都会看起来会像是以 100% 分辨率运行。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="230"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="231"/>
       <source>Sets the maximum amount of blocks that the log can display.
 This usually equals the number of lines.
 Set 0 in order to remove the limit.</source>
@@ -2096,7 +2102,7 @@ Set 0 in order to remove the limit.</source>
 设置 0 以删除限制。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="231"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="232"/>
       <source>Sets the maximum amount of blocks that the TTY can display.
 This usually equals the number of lines.
 Set 0 in order to remove the limit.</source>
@@ -2105,44 +2111,44 @@ Set 0 in order to remove the limit.</source>
 设置 0 以删除限制。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="232"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="233"/>
       <source>Changes the overall look of RPCS3.
 Choose a stylesheet and click Apply to change between styles.</source>
       <translation>更改RPCS3的整体外观。
 选择一个“风格”并点击“应用”，可以在风格之间切换。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="233"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="234"/>
       <source>Shows the initial welcome screen upon starting RPCS3.</source>
       <translation>启动 RPCS3 时，展示初次使用欢迎界面。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="234"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="235"/>
       <source>Shows a confirmation dialog when the game window is being closed and when a game was booted while another game is running.</source>
       <translation>在关闭游戏窗口,以及已有游戏运行时启动另一款游戏时,显示确认对话框。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="235"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="236"/>
       <source>Shows a dialog when packages and firmware were installed successfully.</source>
       <translation>在软件包和固件安装成功时,显示对话框。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="236"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="237"/>
       <source>Shows a dialog when obsolete settings were found.</source>
       <translation>发现过时的设置项时，展示一个对话框。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="237"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="238"/>
       <source>Shows a dialog in the game pad configuration when the same button was assigned twice.</source>
       <translation>在游戏手柄配置中，当同一个按键被分配了两次时，展示一个对话框。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="238"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="239"/>
       <source>Shows a dialog when RPCS3 is ready to restart after an update.</source>
       <translation>RPCS3 更新完成后准备重启时，展示一个对话框。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="239"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="240"/>
       <source>Checks if an update is available on startup and asks if you want to update.
 If &quot;Automatic&quot; is selected, the update will run automatically without user confirmation.
 If &quot;Background&quot; is selected, the check is done silently in the background and a new download option is shown in the top right corner of the menu if a new version was found.</source>
@@ -2151,46 +2157,46 @@ If &quot;Background&quot; is selected, the check is done silently in the backgro
 如果选择“后台”，检查将在后台静默进行；若发现新版本，菜单右上角将显示新的下载选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="240"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="241"/>
       <source>Enables use of Discord Rich Presence to show what game you are playing on Discord.
 Requires a restart of RPCS3 to completely close the connection.</source>
       <translation>启用 Discord Rich Presence 功能，以在 Discord 上显示你正在游玩的游戏。
 需要重启 RPCS3 才能完全关闭连接。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="241"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="242"/>
       <source>Tell your friends what you are doing.</source>
       <translation>告诉你的好友你正在做什么（在玩什么游戏）。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="242"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="243"/>
       <source>Prioritize custom user interface colors over properties set in stylesheet.</source>
       <translation>优先使用自定义的用户界面颜色，而非样式表中设置的属性。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="243"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="244"/>
       <source>This is the ID used for hardware statistics.
 It should only be reset if you change your hardware configuration or if you copied RPCS3 to another PC.</source>
       <translation>这是用于硬件统计的 ID。
 仅当你更改了硬件配置，或将 RPCS3 复制到另一台 PC 时，才应重置此 ID。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="244"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="245"/>
       <source>Use the game pad that is configured for player 1 to navigate in the GUI.</source>
       <translation>使用为玩家 1 配置的游戏手柄来进行界面（GUI）导航。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="245"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="246"/>
       <source>Keep control over pad navigation if RPCS3 is not the active window.</source>
       <translation>即使 RPCS3 不是活跃窗口，也保持手柄对导航的控制。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="246"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="247"/>
       <source>Set the audio volume of the user interface. This does not affect the ingame audio.</source>
       <translation>设置用户界面的音频音量。此设置不影响游戏内音频。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="250"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="251"/>
       <source>Single-threaded: All pad handlers run on the same thread sequentially.
 Multi-threaded: Each pad handler has its own thread.
 Only use multi-threaded if you can spare the extra threads.</source>
@@ -2199,26 +2205,26 @@ Only use multi-threaded if you can spare the extra threads.</source>
 仅当你有富余的线程资源时，才应使用多线程模式。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="251"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="252"/>
       <source>Shows all configured pads as always connected ingame even if they are physically disconnected.</source>
       <translation>始终在游戏中显示所有配置的手柄为已连接状态，即使实际上它们已断开连接。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="252"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="253"/>
       <source>Some games support native keyboard input.
 Basic will work in these cases.</source>
       <translation>部分游戏支持原生键盘输入。
 在此类情况下，“基础”（Basic）模式即可正常工作。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="253"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="254"/>
       <source>Some games support native mouse input.
 Basic or Raw will work in these cases.</source>
       <translation>部分游戏支持原生鼠标输入。 
 在此类情况下，“基础”（Basic）或“原始”（Raw）模式均可正常工作。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="254"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="255"/>
       <source>Currently only used for cellMusic emulation.
 Select Qt to use the default output device of your operating system.
 This may not be able to play all audio formats.</source>
@@ -2227,27 +2233,27 @@ This may not be able to play all audio formats.</source>
 该选项可能无法播放所有音频格式。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="255"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="256"/>
       <source>Select Qt Camera to use the default camera device of your operating system.</source>
       <translation>选择 Qt Camera 会使用操作系统的默认摄像头设备。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="256"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="257"/>
       <source>Depending on the game, you may need to select a specific camera type.</source>
       <translation>根据游戏的不同，你可能需要选择特定的摄像头类型。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="257"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="258"/>
       <source>Flips the camera image either horizontally, vertically, or on both axes.</source>
       <translation>将摄像头图像水平翻转，垂直翻转，或在两个轴上都翻转。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="258"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="259"/>
       <source>Select the camera that you want to use during gameplay.</source>
       <translation>选择你想要在游戏过程中使用的相机。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="259"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="260"/>
       <source>PlayStation Move support.
 Fake: Experimental! This maps Move controls to DS3 controller mappings.
 Mouse: Emulate PSMove with Mouse handler.
@@ -2258,7 +2264,7 @@ Raw Mouse: Emulate PSMove with Raw Mouse handler.</source>
 原始鼠标（Raw Mouse）：使用原始鼠标处理程序模拟 PSMove。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="260"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="261"/>
       <source>Buzz! support.
 Select 1 or 2 controllers if the game requires Buzz! controllers and you don&apos;t have real controllers.
 Select Null if the game has support for DualShock or if you have real Buzz! controllers.</source>
@@ -2267,7 +2273,7 @@ Select Null if the game has support for DualShock or if you have real Buzz! cont
 如果游戏支持 DualShock 控制器，或你拥有实体 Buzz! 控制器，请选择“无”（Null）。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="261"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="262"/>
       <source>DJ Hero Turntable controller support.
 Select 1 or 2 controllers if the game requires DJ Hero Turntable controllers and you don&apos;t have real turntable controllers.
 Select Null if the game has support for DualShock or if you have real turntable controllers.
@@ -2278,7 +2284,7 @@ A real turntable controller can be used at the same time as an emulated turntabl
 实体转盘控制器可与模拟的转盘控制器同时使用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="262"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="263"/>
       <source>Guitar Hero Live (GHL) Guitar controller support.
 Select 1 or 2 controllers if the game requires GHL Guitar controllers and you don&apos;t have real guitar controllers.
 Select Null if the game has support for DualShock or if you have real guitar controllers.
@@ -2289,7 +2295,7 @@ A real guitar controller can be used at the same time as an emulated guitar cont
 实体吉他控制器可与模拟的吉他控制器同时使用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="263"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="264"/>
       <source>USIO support.
 Fighting Games: Emulate USIO for fighting games.
 Shooter Games: Emulate USIO for shooter games.
@@ -2300,41 +2306,41 @@ Note that rhythm games (such as Taiko no Tatsujin series) are always supported n
 注意无论上面选择哪一个选项,始终都支持节奏游戏(例如太鼓达人系列)。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="264"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="265"/>
       <source>Allows pad and keyboard input while the game window is unfocused.</source>
       <translation>允许在游戏窗口失去焦点的情况下进行手柄和键盘输入。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="265"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="266"/>
       <source>Shows the raw position of the PS Move input.
 This can be very helpful during calibration screens.</source>
       <translation>显示 PS Move 控制器的原始输入位置。
 这在校准屏幕时非常有用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="266"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="267"/>
       <source>Select up to 3 emulated MIDI devices and their types.</source>
       <translation>选择模拟的 MIDI 设备及其类型，最多三个。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="267"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="268"/>
       <source>Enables mouse-based gyro emulation at game startup. It can also be toggled at any time with the associated hotkey.
 Hold the right mouse button to activate gyro input: moving the mouse maps to the X and Z motion axes, and the scroll wheel maps to the Y axis. Release the button to reset the motion values.</source>
       <translation>在游戏启动时启用基于鼠标的陀螺仪模拟。也可以随时通过相关热键切换。
 按住右键以激活陀螺仪输入: 鼠标的移动将映射到 X 和 Z 运动轴,滚轮映射到 Y 轴。松开按钮即可重置运动数值。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="269"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="270"/>
       <source>Locks the native overlay input to the first player.</source>
       <translation>将原生输入显示锁定到第一个玩家上。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="273"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="274"/>
       <source>If set to Connected, RPCS3 will allow programs to use your internet connection.</source>
       <translation>如果设置为已连接（Connected），RPCS3 将允许程序使用你的互联网连接。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="274"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="275"/>
       <source>If set to RPCN, RPCS3 will use the RPCN server as PSN connection if the game is supported.
 If set to Simulated, RPCS3 will try to fake the PSN connection, but any actual attempt at using the PSN functionality may result in errors or crashes.
 Simulated is only available in custom configurations.</source>
@@ -2343,57 +2349,64 @@ Simulated is only available in custom configurations.</source>
 模拟（Simulated）仅在自定义配置中可用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="275"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="276"/>
       <source>DNS used to resolve hostnames by applications.</source>
       <translation>用于应用程序解析主机名的 DNS。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="276"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="277"/>
       <source>DNS Swap List.
 Only available in custom configurations.</source>
       <translation>DNS 交换列表。 
 仅在自定义配置中可用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="277"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="278"/>
       <source>Interface IP Address to bind to.
 Only available in custom configurations.</source>
       <translation>要绑定的（网络）接口 IP 地址。 
 仅在自定义配置中可用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="278"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="279"/>
       <source>Enable UPNP.
 This will automatically forward ports bound on 0.0.0.0 if your router has UPNP enabled.</source>
       <translation>启用 UPnP。
 如果你的路由器启用了 UPnP，此选项将自动转发绑定到 0.0.0.0 的端口。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="279"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="280"/>
       <source>Derive the MAC address from the PSID.</source>
       <translation>从 PSID 推导 MAC 地址。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="280"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="281"/>
       <source>Changes the RPCN country.</source>
       <translation>更改 RPCN 国家。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="281"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="282"/>
       <source>Enable connection to the Clans server.
 Only affects games supporting the Clans feature.</source>
       <translation>启用连接至 Clans 服务器。
 仅影响支持 Clans 功能的游戏。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="285"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="283"/>
+      <source>Enable in-game voice chat with other players over RPCN.
+Your microphone is taken from the Audio tab. Without a microphone you can still hear other players.
+Only affects games supporting voice chat. Players can be muted in the home menu.</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="287"/>
       <source>The console region defines the license area of the PS3.
 Depending on the license area, some games may not work.</source>
       <translation>主机区域定义了 PS3 的授权区域。
 根据授权区域的不同，有些游戏可能无法运行。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="286"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="288"/>
       <source>Some games may fail to boot if the system language is not available in the game itself.
 Other games will switch language automatically to what is selected here.
 It is recommended leaving this on a language supported by the game.</source>
@@ -2402,24 +2415,24 @@ It is recommended leaving this on a language supported by the game.</source>
 建议将此项设置为游戏所支持的语言。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="287"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="289"/>
       <source>Select the PS3&apos;s date format.</source>
       <translation>请选择 PS3 的日期格式。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="288"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="290"/>
       <source>Select the PS3&apos;s time format.</source>
       <translation>选择 PS3 的时间格式。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="289"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="291"/>
       <source>Sets the used keyboard layout.
 Currently only US, Japanese and German layouts are fully supported at this moment.</source>
       <translation>设置所使用的键盘布局。
 目前仅美式（US）、日语和德语布局在当前得到完整支持。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="290"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="292"/>
       <source>The button used for enter/accept/confirm in system dialogs.
 Change this to use the Circle button instead, which is the default configuration on Japanese systems and in many Japanese games.
 In these cases having the cross button assigned can often lead to confusion.</source>
@@ -2428,21 +2441,21 @@ In these cases having the cross button assigned can often lead to confusion.</so
 在这些情况下，若仍将叉键设为确认键，常常会引起混淆。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="291"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="293"/>
       <source>Required for some Homebrew.
 If unsure, do not use this option.</source>
       <translation>某些自制软件（Homebrew）所需。
 如果不确定，请勿使用此选项。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="292"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="294"/>
       <source>Required for some Homebrew or Game Mods.
 If unsure, do not use this option</source>
       <translation>某些自制软件（Homebrew）或游戏模组（Game Mods）所需。
 如果不确定，请勿使用此选项</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="293"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="295"/>
       <source>Automatically removes older files from disk cache on boot if it grows larger than the specified value.
 Games can use the cache folder to temporarily store data outside of system memory. It is not used for long-term storage.
 
@@ -2453,14 +2466,14 @@ This setting is only available in the global configuration.</source>
 此设置仅在全局配置中可用。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="294"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="296"/>
       <source>Sets the time to be used within the console. This will be applied as an offset that tracks wall clock time.
 Can be reset to current wall clock time by clicking &quot;Set to Now&quot;.</source>
       <translation>设置主机内部使用的时间。该时间将以偏移量的形式应用，并跟随系统当前的实际时间（墙上时钟）同步。
 点击“设为当前时间”（Set to Now）可将其重置为系统当前的实际时间；。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="295"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="297"/>
       <source>Set the Model Name for the emulated HDD.
 Checked by System 357 games.
 If unsure, leave this field empty.</source>
@@ -2469,7 +2482,7 @@ System 357 游戏会检测该项。
 如果不确定,可以留空此栏。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="296"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="298"/>
       <source>Set the Serial Number for the emulated HDD.
 Checked by System 357 games.
 If unsure, leave this field empty.</source>
@@ -2478,178 +2491,178 @@ System 357 游戏会检测该项。
 如果不确定,可以留空此栏。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="301"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="303"/>
       <source>This controller is disabled and will appear as disconnected to software. Choose another handler to enable it.</source>
       <translation>此控制器已被禁用，软件中会显示它未连接。请选择另一个控制器以启用它。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="302"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="304"/>
       <source>This port is currently assigned to a custom controller by the application and can&apos;t be changed.</source>
       <translation>这个端口当前被应用分配给了自定义控制器，无法更改。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="303"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="305"/>
       <source>While it is possible to use a keyboard as a pad in RPCS3, the use of an actual controller is strongly recommended.&lt;br&gt;To bind mouse movement to a button or joystick, click on the desired button to activate it, then click and hold while dragging the mouse to a direction.</source>
       <translation>虽然可以在 RPCS3 中使用键盘模拟手柄，但强烈建议使用实体控制器。&lt;br&gt;若要将鼠标移动绑定到某个按键或摇杆，请先点击目标按键以激活绑定，然后按住鼠标并朝所需方向拖动。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="304"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="306"/>
       <source>In order to use the DualShock 3 handler, you need to install the official DualShock 3 driver first.&lt;br&gt;See the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
       <translation>要使用 DualShock 3 处理程序，你首先需要安装官方的 DualShock 3 驱动程序。&lt;br&gt;请参阅&lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;以获取说明。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="305"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="307"/>
       <source>In order to use the DualShock 3 handler, you might need to add udev rules to let RPCS3 access the controller.&lt;br&gt;See the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
       <translation>要使用 DualShock 3 处理程序，你可能需要添加 udev 规则来允许 RPCS3 访问该设备。&lt;br&gt;可以查看&lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;中的指南以进行操作。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="306"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="308"/>
       <source>The DualShock 3 handler is recommended for official DualShock 3 controllers.</source>
       <translation>对于官方的 DualShock 3 控制器，推荐使用 DualShock 3 处理程序。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="307"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="309"/>
       <source>If you have any issues with the DualShock 4 handler, it might be caused by third-party tools such as DS4Windows. It&apos;s recommended that you disable them while using this handler.</source>
       <translation>如果你在使用 DualShock 4 处理程序时遇到任何问题，可能是因为第三方工具如 DS4Windows 导致的。建议在使用此处理程序时禁用这些工具。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="308"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="310"/>
       <source>In order to use the DualShock 4 handler, you might need to add udev rules to let RPCS3 access the controller.&lt;br&gt;See the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
       <translation>要使用 DualShock 4 处理程序，你可能需要添加 udev 规则来允许 RPCS3 访问该设备。&lt;br&gt;可以查看&lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;中的指南以进行操作。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="309"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="311"/>
       <source>The DualShock 4 handler is recommended for official DualShock 4 controllers.</source>
       <translation>对于官方的 DualShock 4 控制器，推荐使用 DualShock 4 处理程序。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="310"/>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="311"/>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="312"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="313"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="314"/>
       <source>The DualSense handler is recommended for official DualSense controllers.</source>
       <translation>对于官方的 DualSense 控制器，推荐使用 DualSense 处理程序。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="313"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="315"/>
       <source>The Skateboard handler is recommended for official RIDE skateboard controllers.</source>
       <translation>对于官方的 RIDE 滑板（skateboard）控制器，推荐使用 Skateboard 处理程序。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="314"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="316"/>
       <source>The PS Move handler is recommended for official PS Move controllers.</source>
       <translation>对于官方的 PS 体感控制器，推荐使用 PS Move 处理程序。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="315"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="317"/>
       <source>The OpenXR handler uses VR controllers (for example Meta Quest, Valve Index, HTC Vive or Windows Mixed Reality controllers) through an OpenXR runtime like SteamVR or the Meta Quest Link app.&lt;br&gt;You can use both controllers as one gamepad, or each controller on its own.&lt;br&gt;The controllers only send input while the headset is in use and RPCS3 has the focus in VR (close the dashboard of your runtime). RPCS3 shows up as a VR application while this handler is selected.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="316"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="318"/>
       <source>The XInput handler will work with Xbox controllers and many third-party PC-compatible controllers. Pressure sensitive buttons from SCP are supported when SCP&apos;s XInput1_3.dll is placed in the main RPCS3 directory. For more details, see the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;.</source>
       <translation>XInput 处理程序适用于 Xbox 控制器以及兼容 PC 的第三方控制器。当把 SCP 的 XInput1_3.dll 放在 RPCS3 的主目录中时，就可支持 SCP 的压力感应按键。更多详细信息，请参阅&lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="317"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="319"/>
       <source>The evdev handler should work with any controller that has Linux support.&lt;br&gt;If your joystick is not being centered properly, read the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
       <translation>evdev 处理程序能与任何支持 Linux 的控制器一起使用。如果你的手柄无法正确居中，请参阅&lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;以获取说明。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="318"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="320"/>
       <source>The MMJoystick handler should work with almost any controller recognized by Windows. However, it is recommended that you use the more specific handlers if you have a controller that supports them.</source>
       <translation>MMJoystick控制器能够与几乎所有Windows可识别的控制器兼容。然而，如果你的控制器支持其它的控制器程序，推荐你使用其它具体的处理程序。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="319"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="321"/>
       <source>The SDL handler supports a variety of controllers across different platforms.</source>
       <translation>SDL控制器支持在不同平台上的各种控制器。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="321"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="323"/>
       <source>Resets the sensor orientation when pressed.&lt;br&gt;Toggle the checkbox to enable or disable the orientation feature.&lt;br&gt;Currently only used for PS Move interactions.</source>
       <translation>按下时重置传感器方向。&lt;br&gt;切换复选框以启用或禁用方向功能。&lt;br&gt;目前仅用于 PS Move 交互。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="322"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="324"/>
       <source>Assigns the infrared sensors and tilt values of the Tony Hawk RIDE skateboard.&lt;br&gt;Analog inputs like triggers or sticks are recommended, since the skateboard reports gradual values.&lt;br&gt;Only used if the device class is set to Skateboard.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="323"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="325"/>
       <source>Applies the stick multipliers while this special button is pressed.&lt;br&gt;Enable &quot;Toggle&quot; if you want to toggle the analog limiter on button press instead.&lt;br&gt;If no button has been assigned, the stick multipliers are always applied.</source>
       <translation>按下此特殊按钮时应用摇杆倍增器。&lt;br&gt;如果需要通过按钮按压切换模拟限制器，请启用“切换”选项。&lt;br&gt;如果未分配任何按钮，摇杆倍增器将始终生效。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="324"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="326"/>
       <source>Controls the intensity of pressure sensitive buttons while this special button is pressed.&lt;br&gt;Enable &quot;Toggle&quot; if you want to toggle the intensity on button press instead.&lt;br&gt;Use the percentage to change how hard you want to press a button.</source>
       <translation>此选项控制按下特殊按钮时触发压感按钮的强度。&lt;br&gt;如果想在按压按钮时切换强度，请启用“切换”选项。&lt;br&gt;使用百分比来调整想要按压按钮的力度。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="325"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="327"/>
       <source>Controls the deadzone of pressure sensitive buttons. It determines how far the button has to be pressed until it is recognized by the game. The resulting range will be projected onto the full button sensitivity range.</source>
       <translation>设置压感按钮的触发值，这决定了被游戏识别到所需的最小按压力度。输出范围将被映射到所有按钮的灵敏度范围上。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="326"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="328"/>
       <source>The actual DualShock 3&apos;s stick range is not circular but formed like a rounded square (or squircle) which represents the maximum range of the emulated sticks. You can use the squircle values to modify the stick input if your sticks can&apos;t reach the corners of that range. A value of 0 does not apply any so called squircling. A value of 4000 is usually recommended.</source>
       <translation>真实的 DualShock 3 手柄摇杆的活动范围并非圆形，而是呈圆角正方形（也称作方圆形），这一形状对应模拟摇杆的最大活动边界。如果你的摇杆无法触达该范围的边角区域，可通过方圆形参数值调整摇杆输入。参数值设为 0 时，不会启用所谓的方圆形修正效果；该参数通常推荐设置为 4000。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="327"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="329"/>
       <source>The stick multipliers can be used to change the sensitivity of your stick movements.&lt;br&gt;The default setting is 1 and represents normal input.</source>
       <translation>摇杆灵敏度可以用来调整摇杆动作的灵敏度。&lt;br&gt;默认设置为 1，表示正常输入。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="328"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="330"/>
       <source>A stick&apos;s deadzone determines how far the stick has to be moved until it is fully recognized by the game. The resulting range will be projected onto the full input range in order to give you a smooth experience. Movement inside the deadzone is simulated using the anti-deadzone slider (default is 13%), so don&apos;t worry if there is still movement shown in the emulated stick preview.</source>
       <translation>摇杆的死区决定了摇杆需要移动多远才会被游戏完全识别。该范围之后会被映射到完整的输入范围内，以提供平滑的操作体验。死区内的微小移动会通过“反死区”滑块（默认为 13%）进行模拟，因此即使在模拟摇杆预览中仍看到移动，也无需担心。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="329"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="331"/>
       <source>The PS3 activates two motors (large and small) to handle controller vibrations.&lt;br&gt;You can enable, disable or even switch these signals for the currently selected pad here.&lt;br&gt;The game sends values from 0-255 to activate the motors.&lt;br&gt;Any value smaller or equal the threshold will be set to 0. This is 63 by default for pad handlers other than DualShock3 in order to emulate the DualShock3&apos;s behavior.</source>
       <translation>PS3 通过两个马达（大马达和小马达）来实现手柄震动。&lt;br&gt;你可以在此处为当前选中的手柄启用、禁用，甚至交换这两个马达的信号。&lt;br&gt;游戏会发送 0–255 的数值来控制马达震动强度。&lt;br&gt;任何小于或等于阈值的数值将被设为 0。&lt;br&gt;对于非 DualShock 3 手柄的控制器驱动，默认阈值为 63，以模拟 DualShock 3 的震动行为。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="330"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="332"/>
       <source>Use this to configure the gamepad motion controls.</source>
       <translation>此选项用来配置游戏手柄的运动控制。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="331"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="333"/>
       <source>The emulated stick values (red dots) in the stick preview represent the actual stick positions as they will be visible to the game. The actual DualShock 3&apos;s stick range is not circular but formed like a rounded square (or squircle) which represents the maximum range of the emulated sticks. The blue regular dots represent the raw stick values (including stick multipliers) before they are converted for ingame usage.</source>
       <translation>摇杆预览中的模拟摇杆值（红点）表示游戏实际接收到的摇杆位置。DualShock 3 摇杆的真实活动范围并非圆形，而是类似圆角正方形（或方圆形），这代表了模拟摇杆的最大输入范围。蓝色的普通点表示转换为游戏输入前的原始摇杆值（包含摇杆倍率）。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="332"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="334"/>
       <source>A trigger&apos;s deadzone determines how far the trigger has to be moved until it is recognized by the game. The resulting range will be projected onto the full input range in order to give you a smooth experience.</source>
       <translation>扳机的死区决定了扳机需要按下多深才会被游戏识别。该有效范围会被映射到完整的输入区间，以提供平滑的操作体验。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="333"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="335"/>
       <source>With keyboards, you are inevitably restricted to 8 stick directions (4 straight + 4 diagonal). Furthermore, the stick will jump to the maximum value of the chosen direction immediately when a key is pressed. The stick interpolation can be used to work-around both of these issues by smoothening out these directional changes. The lower the value, the longer you have to press or release a key until the maximum amplitude is reached.</source>
       <translation>使用键盘，你不可避免地会被限制在8个摇杆方向（4个直线+4个对角线）。
 此外，当按下一个键时，摇杆会立即跳到所选方向的最大值。
 摇杆插值可以通过平滑这些方向变化来解决这两个问题。值越低，你按下或释放键的时间就越长，直到达到最大幅度。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="334"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="336"/>
       <source>The mouse deadzones represent the games&apos; own deadzones on the x and y axes. Games usually enforce their own deadzones to filter out small unwanted stick movements. In consequence, mouse input feels unintuitive since it relies on immediate responsiveness. You can change these values temporarily during gameplay in order to find out the optimal values for your game (Alt+T and Alt+Y for x, Alt+U and Alt+I for y).</source>
       <translation>鼠标死区表示游戏自身在 X 轴和 Y 轴上设置的死区。游戏通常会设置自己的死区，以过滤摇杆的微小非预期移动。因此，使用鼠标输入时会感觉不够直观，因为鼠标依赖即时响应。你可以在游戏过程中临时调整这些值，以找到最适合当前游戏的设置（Alt+T / Alt+Y 调整 X 轴，Alt+U / Alt+I 调整 Y 轴）。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="335"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="337"/>
       <source>The mouse acceleration can be used to amplify your mouse movements on the x and y axes. Increase these values if your mouse movements feel too slow while playing a game. You can change these values temporarily during gameplay in order to find out the optimal values (Alt+G and Alt+H for x, Alt+J and Alt+K for y). Keep in mind that modern mice usually provide different modes and settings that can be used to change mouse movement speeds as well.</source>
       <translation>鼠标加速可以用来放大你在x轴和y轴上的鼠标移动。如果你在玩游戏时觉得鼠标移动速度过慢，可以增加这些值。
 你可以在游戏过程中暂时更改这些值来找到最合适的值 (按Alt+G和Alt+H改变X轴的值，按Alt+J和Alt+K改变Y轴的值)。
 请注意，现代鼠标通常提供独立的模式和设置，可以用来改变鼠标移动速度。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="336"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="338"/>
       <source>The mouse movement mode determines how the mouse movement is translated to pad input.&lt;br&gt;Use the relative mode for traditional mouse movement.&lt;br&gt;Use the absolute mode to use the mouse&apos;s distance to the center of the screen as input value.</source>
       <translation>鼠标移动模式决定鼠标动作如何转换为手柄输入。&lt;br&gt;使用相对模式可获得传统鼠标移动效果。&lt;br&gt;使用绝对模式则以鼠标到屏幕中心的距离作为输入值。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="337"/>
+      <location filename="./rpcs3/rpcs3qt/tooltips.h" line="339"/>
       <source>Left-click: remap this button.&lt;br&gt;Shift + Left-click: add an additional button mapping.&lt;br&gt;Ctrl + Left-click: Create a combo by adding a button to the last mapping.&lt;br&gt;Alt + Left-click: differentiate between trigger press and release (only XInput for now).&lt;br&gt;Right-click: clear this button mapping.</source>
       <translation>左键单击:重映射此按键。&lt;br&gt;Shift + 左键单击:添加额外的按键映射。&lt;br&gt;Ctrl + 左键单击:通过向最后一个映射添加按键来创建组合键。&lt;br&gt;Alt + 左键单击:区分扳机键的按下与松开(目前仅支持 XInput 设备)。&lt;br&gt;右键单击:清除此按键映射。</translation>
     </message>
@@ -7660,33 +7673,33 @@ Notes:
   <context>
     <name>gs_frame</name>
     <message>
-      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="497"/>
+      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="502"/>
       <source>Recording saved: %0</source>
       <translation>录制已保存：%0</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="572"/>
-      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="585"/>
+      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="577"/>
+      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="590"/>
       <source>Recording not possible</source>
       <translation>无法录制</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="598"/>
+      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="603"/>
       <source>Recording started</source>
       <translation>录制开始</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="1119"/>
+      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="1124"/>
       <source>Screenshot saved: %0</source>
       <translation>截图已保存: %0</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="1218"/>
+      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="1223"/>
       <source>Exit Game?</source>
       <translation>退出游戏？</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="1219"/>
+      <location filename="./rpcs3/rpcs3qt/gs_frame.cpp" line="1224"/>
       <source>Do you really want to exit the game?&lt;br&gt;&lt;br&gt;Any unsaved progress will be lost!&lt;br&gt;</source>
       <translation>确认要退出游戏吗？&lt;br&gt;&lt;br&gt;所有未保存的进度都将丢失！&lt;br&gt;</translation>
     </message>
@@ -8559,13 +8572,13 @@ File was too small.</source>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.cpp" line="13"/>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="385"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="392"/>
       <source>Select</source>
       <translation>Select</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.cpp" line="14"/>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="383"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="390"/>
       <source>Start</source>
       <translation>开始</translation>
     </message>
@@ -10127,824 +10140,865 @@ Subject:</source>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="237"/>
+      <source>Voice Chat</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="238"/>
+      <source>Enable Voice Chat</source>
+      <comment>Voice Chat</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="239"/>
+      <source>Microphone Volume</source>
+      <comment>Voice Chat</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="240"/>
+      <source>Mute %0</source>
+      <comment>Voice Chat</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="241"/>
+      <source>No other players in the voice chat</source>
+      <comment>Voice Chat</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="242"/>
       <source>Restart Game</source>
       <translation>重启游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="238"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="243"/>
       <source>Settings</source>
       <translation>设置</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="239"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="244"/>
       <source>Save custom configuration?</source>
       <translation>保存自定义设置？</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="240"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="245"/>
       <source>Save</source>
       <translation>保存</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="241"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="246"/>
       <source>Discard the current settings&apos; changes?</source>
       <translation>放弃当前更改的设置吗？</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="242"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="247"/>
       <source>Discard</source>
       <translation>弃用</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="243"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="248"/>
       <source>To default</source>
       <translation>恢复默认</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="244"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="249"/>
       <source>Audio</source>
       <translation>音频</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="245"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="250"/>
       <source>Master Volume</source>
       <comment>Audio</comment>
       <translation>Master Volume</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="246"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="251"/>
       <source>Audio Backend</source>
       <comment>Audio</comment>
       <translation>音频后端</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="247"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="252"/>
       <source>Enable Buffering</source>
       <comment>Audio</comment>
       <translation>启用音频缓冲</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="248"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="253"/>
       <source>Desired Audio Buffer Duration</source>
       <comment>Audio</comment>
       <translation>所需音频缓冲区持续时间</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="249"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="254"/>
       <source>Enable Time Stretching</source>
       <comment>Audio</comment>
       <translation>启用时间拉伸</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="250"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="255"/>
       <source>Time Stretching Threshold</source>
       <comment>Audio</comment>
       <translation>时间拉伸阈值</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="251"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="256"/>
       <source>Video</source>
       <translation>视频</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="252"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="257"/>
       <source>VSync</source>
       <comment>Video</comment>
       <translation>垂直同步</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="253"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="258"/>
       <source>Frame Limit</source>
       <comment>Video</comment>
       <translation>帧率限制</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="254"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="259"/>
       <source>Anisotropic Filter Override</source>
       <comment>Video</comment>
       <translation>各向异性过滤覆盖</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="255"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="260"/>
       <source>Output Scaling</source>
       <comment>Video</comment>
       <translation>输出滤镜</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="256"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="261"/>
       <source>FidelityFX CAS Sharpening Intensity</source>
       <comment>Video</comment>
       <translation>FidelityFX CAS 锐化强度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="257"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="262"/>
       <source>Graphics Renderer</source>
       <comment>Video</comment>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="258"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="263"/>
       <source>Resolution Scale</source>
       <comment>Video</comment>
       <translation>分辨率缩放</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="259"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="264"/>
       <source>Resolution Scale Threshold</source>
       <comment>Video</comment>
       <translation>分辨率缩放阈值</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="260"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="265"/>
       <source>Stretch To Display Area</source>
       <comment>Video</comment>
       <translation>拉伸显示区域</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="261"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="266"/>
       <source>Stereo Mode</source>
       <comment>Video</comment>
       <translation>立体声模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="262"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="267"/>
       <source>OpenXR Render Mode</source>
       <comment>Video</comment>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="263"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="268"/>
       <source>Input</source>
       <translation>输入</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="264"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="269"/>
       <source>Background Input Enabled</source>
       <comment>Input</comment>
       <translation>后台输入已启用</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="265"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="270"/>
       <source>Keep Pads Connected</source>
       <comment>Input</comment>
       <translation>保持控制器连接</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="266"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="271"/>
       <source>Show PS Move Cursor</source>
       <comment>Input</comment>
       <translation>显示PS Move光标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="267"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="272"/>
       <source>Camera Flip</source>
       <comment>Input</comment>
       <translation>摄像头翻转</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="268"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="273"/>
       <source>Pad Handler Mode</source>
       <comment>Input</comment>
       <translation>手柄控制器模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="269"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="274"/>
       <source>Pad Handler Sleep</source>
       <comment>Input</comment>
       <translation>手柄休眠</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="270"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="275"/>
       <source>Fake PS Move Rotation Cone (Horizontal)</source>
       <comment>Input</comment>
       <translation>模拟 PS Move 有效识别范围（水平）</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="271"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="276"/>
       <source>Fake PS Move Rotation Cone (Vertical)</source>
       <comment>Input</comment>
       <translation>模拟 PS Move 有效识别范围（垂直）</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="272"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="277"/>
       <source>Advanced</source>
       <translation>高级</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="273"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="278"/>
       <source>Preferred SPU Threads</source>
       <comment>Advanced</comment>
       <translation>首选 SPU 线程数</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="274"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="279"/>
       <source>Max Power Saving CPU-Preemptions</source>
       <comment>Advanced</comment>
       <translation>功耗墙 CPU 抢占率</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="275"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="280"/>
       <source>Accurate RSX reservation access</source>
       <comment>Advanced</comment>
       <translation>精确的 RSX 预留访问</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="276"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="281"/>
       <source>Sleep Timers Accuracy</source>
       <comment>Advanced</comment>
       <translation>睡眠定时器精确度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="277"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="282"/>
       <source>Handle RSX Memory Tiling</source>
       <comment>Advanced</comment>
       <translation>处理 RSX 内存分块</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="278"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="283"/>
       <source>Max SPURS Threads</source>
       <comment>Advanced</comment>
       <translation>最大 SPURS 线程数</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="279"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="284"/>
       <source>PPU Event Wake-Up Delay</source>
       <comment>Advanced</comment>
       <translation>PPU 事件唤醒延迟</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="280"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="285"/>
       <source>Driver Wake-Up Delay</source>
       <comment>Advanced</comment>
       <translation>唤醒延迟</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="281"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="286"/>
       <source>VBlank Frequency</source>
       <comment>Advanced</comment>
       <translation>帧间隔频率</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="282"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="287"/>
       <source>VBlank NTSC Fixup</source>
       <comment>Advanced</comment>
       <translation>NTSC 帧间隔 修复</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="283"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="288"/>
       <source>Overlays</source>
       <translation>叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="284"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="289"/>
       <source>Show Trophy Popups</source>
       <comment>Overlays</comment>
       <translation>显示奖杯弹窗</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="285"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="290"/>
       <source>Show RPCN Popups</source>
       <comment>Overlays</comment>
       <translation>显示 RPCN 弹窗</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="286"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="291"/>
       <source>Show Shader Compilation Hint</source>
       <comment>Overlays</comment>
       <translation>显示着色器编译提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="287"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="292"/>
       <source>Show PPU Compilation Hint</source>
       <comment>Overlays</comment>
       <translation>显示 PPU 编译提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="288"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="293"/>
       <source>Show Autosave/Autoload Hint</source>
       <comment>Overlays</comment>
       <translation>显示自动保存/自动加载提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="289"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="294"/>
       <source>Show Pressure Intensity Toggle Hint</source>
       <comment>Overlays</comment>
       <translation>显示压力强度切换提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="290"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="295"/>
       <source>Show Analog Limiter Toggle Hint</source>
       <comment>Overlays</comment>
       <translation>显示模拟限制器切换提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="291"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="296"/>
       <source>Show Mouse And Keyboard Toggle Hint</source>
       <comment>Overlays</comment>
       <translation>显示鼠标和键盘切换提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="292"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="297"/>
       <source>Show Fatal Error Hints</source>
       <comment>Overlays</comment>
       <translation>显示致命错误提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="293"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="298"/>
       <source>Record With Overlays</source>
       <comment>Overlays</comment>
       <translation>录制时保留叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="294"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="299"/>
       <source>Play music during boot sequence.</source>
       <comment>Overlays</comment>
       <translation>在启动过程中播放音乐。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="295"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="300"/>
       <source>Performance Overlay</source>
       <translation>性能叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="296"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="301"/>
       <source>Enable Performance Overlay</source>
       <comment>Performance Overlay</comment>
       <translation>启用性能叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="297"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="302"/>
       <source>Enable Framerate Graph</source>
       <comment>Performance Overlay</comment>
       <translation>启用帧率图表</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="298"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="303"/>
       <source>Enable Frametime Graph</source>
       <comment>Performance Overlay</comment>
       <translation>启用帧时间图表</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="299"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="304"/>
       <source>Detail level</source>
       <comment>Performance Overlay</comment>
       <translation>细节等级</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="300"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="305"/>
       <source>Framerate Graph Detail Level</source>
       <comment>Performance Overlay</comment>
       <translation>帧率图表详细程度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="301"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="306"/>
       <source>Frametime Graph Detail Level</source>
       <comment>Performance Overlay</comment>
       <translation>帧时间图表详细程度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="302"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="307"/>
       <source>Framerate Datapoints</source>
       <comment>Performance Overlay</comment>
       <translation>帧率数据点</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="303"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="308"/>
       <source>Frametime Datapoints</source>
       <comment>Performance Overlay</comment>
       <translation>帧时间数据点</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="304"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="309"/>
       <source>Metrics Update Interval</source>
       <comment>Performance Overlay</comment>
       <translation>指标更新间隔</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="305"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="310"/>
       <source>Position</source>
       <comment>Performance Overlay</comment>
       <translation>位置</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="306"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="311"/>
       <source>Center Horizontally</source>
       <comment>Performance Overlay</comment>
       <translation>水平居中</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="307"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="312"/>
       <source>Center Vertically</source>
       <comment>Performance Overlay</comment>
       <translation>垂直居中</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="308"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="313"/>
       <source>Horizontal Margin</source>
       <comment>Performance Overlay</comment>
       <translation>水平边距</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="309"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="314"/>
       <source>Vertical Margin</source>
       <comment>Performance Overlay</comment>
       <translation>垂直边距</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="310"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="315"/>
       <source>Font Size</source>
       <comment>Performance Overlay</comment>
       <translation>字体大小</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="311"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="316"/>
       <source>Opacity</source>
       <comment>Performance Overlay</comment>
       <translation>不透明度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="312"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="317"/>
       <source>Use Window Space</source>
       <comment>Performance Overlay</comment>
       <translation>使用窗口空间</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="313"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="318"/>
       <source>Debug</source>
       <translation>Debug</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="314"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="319"/>
       <source>Debug Overlay</source>
       <comment>Debug</comment>
       <translation>Debug 叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="315"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="320"/>
       <source>Input Debug Overlay</source>
       <comment>Debug</comment>
       <translation>输入调试叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="316"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="321"/>
       <source>Mouse Debug Overlay</source>
       <comment>Debug</comment>
       <translation>鼠标调试叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="317"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="322"/>
       <source>Disable Video Output</source>
       <comment>Debug</comment>
       <translation>禁用视频输出</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="318"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="323"/>
       <source>Texture LOD Bias Addend</source>
       <comment>Debug</comment>
       <translation>纹理细节层次偏差偏移量</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="319"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="324"/>
       <source>Open Big Picture Mode On Boot</source>
       <comment>System</comment>
       <translation>启动时打开大屏模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="320"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="325"/>
       <source>Take Screenshot</source>
       <translation>截取屏幕</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="321"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="326"/>
       <source>SaveState</source>
       <translation>保存状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="322"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="327"/>
       <source>Save Emulation State</source>
       <translation>保存模拟器状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="323"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="328"/>
       <source>Save Emulation State And Exit</source>
       <translation>保存模拟器状态并退出</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="324"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="329"/>
       <source>Reload Last Emulation State</source>
       <translation>重新加载上一次模拟状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="325"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="330"/>
       <source>Reload Second-To-Last Emulation State</source>
       <translation>重新加载倒数第二个模拟状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="326"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="331"/>
       <source>Reload Third-To-Last Emulation State</source>
       <translation>重新加载倒数第三个模拟状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="327"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="332"/>
       <source>Reload Fourth-To-Last Emulation State</source>
       <translation>重新加载 倒数第四次模拟状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="328"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="333"/>
       <source>Toggle Fullscreen</source>
       <translation>切换全屏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="329"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="334"/>
       <source>Start/Stop Recording</source>
       <translation>开始/停止录制</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="330"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="335"/>
       <source>Trophies</source>
       <translation>奖杯</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="331"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="336"/>
       <source>Trophy Progress: %0</source>
       <translation>奖杯进度: %0</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="332"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="337"/>
       <source>Locked trophy: %0</source>
       <translation>锁定的奖杯: %0</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="333"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="338"/>
       <source>Hidden trophy</source>
       <translation>隐藏奖杯</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="334"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="339"/>
       <source>This trophy is hidden</source>
       <translation>该奖杯被隐藏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="335"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="340"/>
       <source>Show hidden trophies</source>
       <translation>显示隐藏奖杯</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="336"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="341"/>
       <source>Hide hidden trophies</source>
       <translation>不显示隐藏的奖杯</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="337"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="342"/>
       <source>Platinum relevant</source>
       <translation>白金相关</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="338"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="343"/>
       <source>Bronze</source>
       <comment>Trophy type</comment>
       <translation>铜</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="339"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="344"/>
       <source>Silver</source>
       <comment>Trophy type</comment>
       <translation>银</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="340"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="345"/>
       <source>Gold</source>
       <comment>Trophy type</comment>
       <translation>金</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="341"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="346"/>
       <source>Platinum</source>
       <comment>Trophy type</comment>
       <translation>白金</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="342"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="347"/>
       <source>Sync trophies</source>
       <translation>同步奖杯</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="343"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="348"/>
       <source>Syncing...</source>
       <translation>正在同步...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="344"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="349"/>
       <source>Synced!</source>
       <translation>已同步!</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="345"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="350"/>
       <source>Sync failed</source>
       <translation>同步失败</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="346"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="351"/>
       <source>Sort: Game Default</source>
       <translation>排序: 游戏默认</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="347"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="352"/>
       <source>Sort: Not Earned</source>
       <translation>排序: 未获得</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="348"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="353"/>
       <source>Sort: Earned Date</source>
       <translation>排序: 已获得</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="349"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="354"/>
       <source>Sort: Grade</source>
       <translation>排序: 等级</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="350"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="355"/>
       <source>Audio muted</source>
       <comment>Audio</comment>
       <translation>音频静音</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="351"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="356"/>
       <source>Audio unmuted</source>
       <comment>Audio</comment>
       <translation>音频未静音</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="352"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="357"/>
       <source>Volume changed to %0</source>
       <comment>Audio</comment>
       <translation>音量已更改为 %0</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="353"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="358"/>
+      <source>Voice chat microphone muted</source>
+      <comment>Audio</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="359"/>
+      <source>Voice chat microphone unmuted</source>
+      <comment>Audio</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="360"/>
       <source>Progress:</source>
       <translation>进度:</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="354"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="361"/>
       <source>Progress: analyzing...</source>
       <translation>进度：分析中...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="355"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="362"/>
       <source>remaining</source>
       <translation>剩余</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="356"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="363"/>
       <source>done</source>
       <translation>完成</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="357"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="364"/>
       <source>file</source>
       <translation>文件</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="358"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="365"/>
       <source>module</source>
       <translation>模块</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="359"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="366"/>
       <source>of</source>
       <translation>/</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="360"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="367"/>
       <source>Please wait</source>
       <translation>请稍候</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="361"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="368"/>
       <source>Stopping. Please wait...</source>
       <translation>停止中。请稍候...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="362"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="369"/>
       <source>Creating savestate. Please wait...</source>
       <translation>保存状态中。请稍候...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="363"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="370"/>
       <source>Scanning PPU Executable...</source>
       <translation>扫描 PPU 可执行文件...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="364"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="371"/>
       <source>Analyzing PPU Executable...</source>
       <translation>分析 PPU 可执行文件...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="365"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="372"/>
       <source>Scanning PPU Modules...</source>
       <translation>扫描 PPU 模块中...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="366"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="373"/>
       <source>Loading PPU Modules...</source>
       <translation>加载 PPU 模块中...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="367"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="374"/>
       <source>Compiling PPU Modules...</source>
       <translation>编译 PPU 模块...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="368"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="375"/>
       <source>Linking PPU Modules...</source>
       <translation>链接 PPU 模块...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="369"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="376"/>
       <source>Applying PPU Code...</source>
       <translation>应用PPU代码中...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="370"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="377"/>
       <source>Building SPU Cache...</source>
       <translation>构建 SPU 缓存中...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="371"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="378"/>
       <source>Press and hold the START button to resume</source>
       <translation>按下并保持START按钮以继续操作</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="372"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="379"/>
       <source>Resuming...!</source>
       <translation>恢复中...！</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="373"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="380"/>
       <source>The PS3 application has likely crashed, you can close it.</source>
       <translation>PS3应用程序可能已经崩溃，你可以关闭它。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="374"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="381"/>
       <source>SaveState failed: Game saving is in progress, wait until finished.</source>
       <translation>保存状态失败：游戏正在保存中，请等待完成。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="375"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="382"/>
       <source>SaveState failed: VDEC-based video/cutscenes are in order, wait for them to end or enable libvdec.sprx.</source>
       <translation>保存状态失败：基于VDEC的视频/过场动画正在播放，请等待其结束或启用 libvdec.sprx。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="376"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="383"/>
       <source>SaveState failed: Failed to lock SPU state, enabling SPU-Compatible mode may fix it.</source>
       <translation>保存状态失败：无法锁定SPU状态，启用与SPU兼容模式可能可以解决此问题。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="377"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="384"/>
       <source>SaveState failed: Failed to lock SPU state, using SPU ASMJIT will fix it.</source>
       <translation>保存状态失败：未能锁定SPU状态，使用SPU ASMJIT 将会解决此问题。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="378"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="385"/>
       <source>Big Picture Mode</source>
       <translation>大屏模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="379"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="386"/>
       <source>Games</source>
       <translation>游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="380"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="387"/>
       <source>Exit Big Picture Mode</source>
       <translation>退出大屏模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="381"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="388"/>
       <source>No games found.
 Add games in the main RPCS3 window.</source>
       <translation>找不到游戏。
 请在 RPCS3 的主窗口中添加游戏。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="382"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="389"/>
       <source>Loading games...</source>
       <translation>正在加载游戏...</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="384"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="391"/>
       <source>Back</source>
       <translation>返回</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="386"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="393"/>
       <source>Invalid</source>
       <translation>无效</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="387"/>
+      <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="394"/>
       <source>Unknown</source>
       <translation>未知</translation>
     </message>
@@ -17383,13 +17437,13 @@ To confirm, type your username below and click &quot;Yes&quot;.
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="718"/>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="779"/>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="879"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2753"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2796"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2871"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3046"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3089"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3667"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4901"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2798"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2841"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2916"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3091"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3134"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3712"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4946"/>
       <source>Reset</source>
       <translation>重置</translation>
     </message>
@@ -17405,8 +17459,8 @@ To confirm, type your username below and click &quot;Yes&quot;.
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="336"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2893"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4553"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2938"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4598"/>
       <source>GPU</source>
       <translation>GPU</translation>
     </message>
@@ -17472,7 +17526,7 @@ To confirm, type your username below and click &quot;Yes&quot;.
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="578"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4949"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4994"/>
       <source>Configure</source>
       <translation>设置</translation>
     </message>
@@ -17548,7 +17602,7 @@ To confirm, type your username below and click &quot;Yes&quot;.
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="963"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1844"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1882"/>
       <source>Additional Settings</source>
       <translation>附加设置</translation>
     </message>
@@ -17634,7 +17688,7 @@ To confirm, type your username below and click &quot;Yes&quot;.
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1247"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4276"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4321"/>
       <source>Volume</source>
       <translation>音量</translation>
     </message>
@@ -17644,1186 +17698,1196 @@ To confirm, type your username below and click &quot;Yes&quot;.
       <translation>主要：0%</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1314"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1306"/>
+      <source>Voice Chat Microphone: 0%</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1352"/>
       <source>Buffering</source>
       <translation>音频缓冲</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1320"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1358"/>
       <source>Enable Buffering</source>
       <translation>启用音频缓冲</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1342"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1380"/>
       <source>Audio Buffer Duration: 0ms</source>
       <translation>音频缓冲持续时间: 0 ms</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1365"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1403"/>
       <source>Enable Time Stretching</source>
       <translation>启用时间拉伸</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1387"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1425"/>
       <source>Time Stretching Threshold: 0%</source>
       <translation>时间拉伸阈值: 0%</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1433"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1471"/>
       <source>Microphone Settings</source>
       <translation>麦克风设置</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1441"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1479"/>
       <source>Microphone Type:</source>
       <translation>麦克风类型：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1479"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1517"/>
       <source>Mic1:</source>
       <translation>Mic1:</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1492"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1530"/>
       <source>Mic3:</source>
       <translation>Mic3:</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1533"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1571"/>
       <source>Mic2:</source>
       <translation>Mic2：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1546"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1584"/>
       <source>Mic4:</source>
       <translation>Mic4:</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1605"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4959"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1643"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="5004"/>
       <source>I/O</source>
       <translation>输入/输出</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1643"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1681"/>
       <source>Guitar Hero Live Emulated Guitar</source>
       <translation>Guitar Hero Live 模拟吉他</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1655"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1693"/>
       <source>USIO Emulated Mode</source>
       <translation>USIO 模拟模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1667"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1705"/>
       <source>Move Handler</source>
       <translation>动态控制器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1679"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1717"/>
       <source>DJ Hero Emulated Turntable</source>
       <translation>DJ Hero 模拟唱盘</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1691"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1729"/>
       <source>Mouse Handler</source>
       <translation>鼠标处理程序</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1703"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1741"/>
       <source>Buzz! Emulated Controller</source>
       <translation>Buzz! 模拟控制器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1715"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1753"/>
       <source>Keyboard Handler</source>
       <translation>键盘控制器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1727"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1765"/>
       <source>Pad Handler Mode</source>
       <translation>手柄控制器模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1739"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1777"/>
       <source>Camera Input</source>
       <translation>摄像头输入</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1751"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1789"/>
       <source>Camera Flip</source>
       <translation>摄像头翻转</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1763"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1801"/>
       <source>Camera</source>
       <translation>摄像头</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1775"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1813"/>
       <source>Camera Handler</source>
       <translation>摄像头处理程序</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1787"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1825"/>
       <source>Emulated MIDI Device 1</source>
       <translation>模拟 MIDI 设备 1</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1806"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1844"/>
       <source>Emulated MIDI Device 3</source>
       <translation>模拟 MIDI 设备 3</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1825"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1863"/>
       <source>Emulated MIDI Device 2</source>
       <translation>模拟 MIDI 设备 2</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1850"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1888"/>
       <source>Enable Background Input</source>
       <translation>启用后台输入</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1857"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1895"/>
       <source>Enable Mouse-based Gyro</source>
       <translation>开启鼠标陀螺仪</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1864"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1902"/>
       <source>Keep Pads Connected</source>
       <translation>保持控制器连接</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1871"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1909"/>
       <source>Lock Overlay Input To Player One</source>
       <translation>将覆盖层输入锁定至玩家 1</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1878"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1916"/>
       <source>Show PS Move Cursor</source>
       <translation>显示PS Move光标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1927"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1965"/>
       <source>System</source>
       <translation>系统</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1967"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2005"/>
       <source>Console Language</source>
       <translation>控制台语言</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1979"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2017"/>
       <source>Console Region</source>
       <translation>控制台区域</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1991"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2029"/>
       <source>Enter Button Assignment</source>
       <translation>设置确认按钮</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2014"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2052"/>
       <source>Disk Cache</source>
       <translation>磁盘缓存</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2020"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2058"/>
       <source>Clear cache automatically</source>
       <translation>自动清理缓存</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2027"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2065"/>
       <source>Cache size: 3072 MB</source>
       <translation>缓存大小：3072 MB</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2070"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2108"/>
       <source>Keyboard Type</source>
       <translation>键盘类型</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2082"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2120"/>
       <source>Date Format</source>
       <translation>日期格式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2094"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2132"/>
       <source>Time Format</source>
       <translation>时间格式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2106"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2144"/>
       <source>Console Time</source>
       <translation>控制台时间</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2151"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2189"/>
       <source>Set to Now</source>
       <translation>立即同步</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2180"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2218"/>
       <source>Homebrew</source>
       <translation>自制软件</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2186"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2224"/>
       <source>Enable /host_root/</source>
       <translation>启用 /host_root/</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2193"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2231"/>
       <source>Empty /dev_hdd0/tmp/</source>
       <translation>清空 /dev_hdd0/tmp/</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2203"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2241"/>
       <source>HDD Model Name</source>
       <translation>HDD 模块名称</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2222"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2260"/>
       <source>HDD Serial Number</source>
       <translation>HDD 序列号</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2279"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2317"/>
       <source>Network</source>
       <translation>网络</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2317"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2355"/>
       <source>Network Configuration</source>
       <translation>网络设置</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2323"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2361"/>
       <source>Network Status</source>
       <translation>网络状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2335"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2373"/>
       <source>DNS</source>
       <translation>DNS</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2354"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2392"/>
       <source>IP/Hosts switches</source>
       <translation>IP/Hosts 交换机</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2373"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2411"/>
       <source>Bind address</source>
       <translation>绑定地址</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2392"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2430"/>
       <source>Enable UPNP</source>
       <translation>启用 UPNP</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2399"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2437"/>
       <source>Derive ethernet address from PSID</source>
       <translation>从 PSID 推导 MAC 地址</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2425"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2463"/>
       <source>PSN Configuration</source>
       <translation>PSN 设置</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2431"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2469"/>
       <source>PSN Status</source>
       <translation>PSN 状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2443"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2481"/>
       <source>Country</source>
       <translation>国家</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2455"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2493"/>
       <source>Enable Clans</source>
       <translation>启用公会</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2504"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2500"/>
+      <source>Enable Voice Chat</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2549"/>
       <source>Advanced</source>
       <translation>高级</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2550"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4703"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2595"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4748"/>
       <source>Core</source>
       <translation>核心</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2556"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2601"/>
       <source>Accurate PPU Vector Estimates</source>
       <translation>精确 PPU 向量估算</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2563"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2608"/>
       <source>Accurate RSX Reservation Access</source>
       <translation>精确 RSX 预留访问</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2570"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2615"/>
       <source>Accurate SPU DMA</source>
       <translation>精确的 SPU DMA</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2577"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2622"/>
       <source>Accurate SPU Reservations</source>
       <translation>精确的 SPU 预留</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2584"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2629"/>
       <source>SPU MMIO Delay</source>
       <translation>SPU MMIO 延迟</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2591"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2636"/>
       <source>Debug Console Mode</source>
       <translation>Debug控制台模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2598"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2643"/>
       <source>Delay Each Odd MFC Command</source>
       <translation>延迟每个奇数 MFC 命令</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2605"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2650"/>
       <source>Disable SPU GETLLAR Spin Optimization</source>
       <translation>禁用 SPU GETLLAR 自旋优化</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2612"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2657"/>
       <source>Emulate HDD Read Speed</source>
       <translation>模拟 HDD 读取速度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2619"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2664"/>
       <source>Emulate BD-ROM Read Speed</source>
       <translation>模拟 BD-ROM 读取速度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2626"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2671"/>
       <source>Enable SPU Loop Detection</source>
       <translation>启用 SPU 循环检测</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2633"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2678"/>
       <source>PPU Reservation Priority</source>
       <translation>PPU 保留优先级</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2640"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2685"/>
       <source>PPU/SPU LLVM Precompilation</source>
       <translation>PPU/SPU LLVM 预编译</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2647"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2692"/>
       <source>Silence All Logs</source>
       <translation>禁用所有日志记录</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2663"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2708"/>
       <source>Savestates</source>
       <translation>即时存档</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2669"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2714"/>
       <source>Anti-Cheat Savestates Mode</source>
       <translation>反作弊的即时存档模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2676"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2721"/>
       <source>SPU Compatible Savestates Mode</source>
       <translation>SPU 兼容即时存档模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2692"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2737"/>
       <source>Sleep Timers Accuracy</source>
       <translation>睡眠定时器精确度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2710"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2755"/>
       <source>Maximum Number of SPURS Threads</source>
       <translation>最大 SPURS 线程数</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2728"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2773"/>
       <source>PPU Event Wake-Up Delay</source>
       <translation>PPU 事件唤醒延迟</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2743"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2788"/>
       <source>0 µs</source>
       <translation>0 µs</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2771"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2816"/>
       <source>Clocks Scale</source>
       <translation>时钟刻度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2786"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2831"/>
       <source>100%</source>
       <translation>100%</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2828"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2873"/>
       <source>Firmware Libraries</source>
       <translation>固件库</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2899"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2944"/>
       <source>Allow Host GPU Labels (Experimental)</source>
       <translation>允许主机GPU标签 (实验性)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2906"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2951"/>
       <source>Disable Blit Engine Upscaling</source>
       <translation>禁用 Blit 引擎放大</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2913"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2958"/>
       <source>Disable MSL Fast Math</source>
       <translation>禁用MSL快速数学</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2920"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2965"/>
       <source>Disable Vertex Cache</source>
       <translation>禁用顶点缓存</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2927"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2972"/>
       <source>Emulate Special Depth Comparison</source>
       <translation>模拟特殊深度比较</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2934"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2979"/>
       <source>Force Hardware MSAA Resolve</source>
       <translation>强制硬件MSAA</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2941"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2986"/>
       <source>Handle RSX Memory Tiling</source>
       <translation>处理 RSX 内存分块</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2948"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2993"/>
       <source>Read Depth Buffer</source>
       <translation>读取深度缓冲</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2955"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3000"/>
       <source>Read Color Buffers</source>
       <translation>读取颜色缓冲区</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2962"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3007"/>
       <source>Use Re-BAR memory for GPU uploads</source>
       <translation>使用 Re-BAR 内存进行 GPU 上传</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2969"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3014"/>
       <source>Write Depth Buffer</source>
       <translation>写入深度缓冲</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2985"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3030"/>
       <source>RSX FIFO Accuracy</source>
       <translation>RSX FIFO 精确度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3003"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3048"/>
       <source>Exclusive Fullscreen Mode</source>
       <translation>全屏模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3021"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3066"/>
       <source>Driver Wake-Up Delay</source>
       <translation>唤醒延迟</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3036"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3081"/>
       <source>1 µs</source>
       <translation>1 µs</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3064"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3109"/>
       <source>VBlank Frequency</source>
       <translation>帧间隔频率</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3079"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3124"/>
       <source>60 Hz</source>
       <translation>60Hz</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3139"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3184"/>
       <source>Emulator</source>
       <translation>模拟器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3179"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3224"/>
       <source>Emulator Settings</source>
       <translation>模拟器设置</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3185"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3230"/>
       <source>Enable GameMode</source>
       <translation>启用 GameMode</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3192"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3237"/>
       <source>Exit RPCS3 when process finishes</source>
       <translation>关闭游戏后退出RPCS3</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3199"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3244"/>
       <source>Pause emulation after loading savestates</source>
       <translation>加载保存状态后暂停游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3206"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3251"/>
       <source>Pause emulation during home menu</source>
       <translation>在主菜单时暂停游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3213"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3258"/>
       <source>Pause emulation on RPCS3 focus loss</source>
       <translation>失去焦点后暂停游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3220"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3265"/>
       <source>Prevent display sleep while running games</source>
       <translation>运行游戏时防止屏幕休眠</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3227"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3272"/>
       <source>Start games in fullscreen mode</source>
       <translation>全屏模式启动游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3234"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3279"/>
       <source>Open Big Picture Mode on boot</source>
       <translation>启动时打开大屏模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3241"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3286"/>
       <source>Use recursive scan</source>
       <translation>使用递归扫描</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3251"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3296"/>
       <source>Overlay Settings</source>
       <translation>叠加层设置</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3257"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3302"/>
       <source>Play music during boot sequence</source>
       <translation>在启动过程中播放音乐</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3264"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3309"/>
       <source>Record and screenshot with overlays</source>
       <translation>录像与截图时显示叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3271"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3316"/>
       <source>Show analog limiter toggle hint</source>
       <translation>显示模拟限制器切换提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3278"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3323"/>
       <source>Show autosave/autoload hint</source>
       <translation>显示自动保存/自动加载提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3285"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3330"/>
       <source>Show capture hints</source>
       <translation>显示捕获提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3292"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3337"/>
       <source>Show fatal error hints</source>
       <translation>显示致命错误提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3299"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3344"/>
       <source>Show mouse and keyboard toggle hint</source>
       <translation>显示鼠标和键盘切换提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3306"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3351"/>
       <source>Show netplay popups</source>
       <translation>显示网络对战弹窗</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3313"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3358"/>
       <source>Show pressure intensity toggle hint</source>
       <translation>显示压感模式切换提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3320"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3365"/>
       <source>Show PPU compilation hint</source>
       <translation>显示PPU编译提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3327"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3372"/>
       <source>Show shader compilation hint</source>
       <translation>显示着色器编译提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3334"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3379"/>
       <source>Show trophy popups</source>
       <translation>显示奖杯弹窗</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3341"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3386"/>
       <source>Use Qt On-Screen-Keyboard</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3367"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3412"/>
       <source>Max LLVM Compile Threads</source>
       <translation>LLVM编译最大核心数</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3379"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3424"/>
       <source>Max Shader Compile Threads</source>
       <translation>最大着色器编译线程</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3395"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3440"/>
       <source>Viewport</source>
       <translation>视窗</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3401"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3446"/>
       <source>Ignore doubleclicks for Fullscreen</source>
       <translation>全屏模式下忽略双击操作</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3408"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3453"/>
       <source>Ignore keyboard hotkeys</source>
       <translation>忽略键盘快捷键</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3415"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3460"/>
       <source>Show mouse cursor in Fullscreen</source>
       <translation>全屏模式下显示鼠标光标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3422"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3467"/>
       <source>Lock mouse cursor in Fullscreen</source>
       <translation>全屏模式下锁定鼠标光标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3444"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3489"/>
       <source>Hide mouse cursor if idle</source>
       <translation>空闲时隐藏鼠标光标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3460"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3505"/>
       <source>ms</source>
       <translation>ms</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3497"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3542"/>
       <source>Resize game window on boot</source>
       <translation>启动时调整游戏窗口大小</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3504"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3549"/>
       <source>Resize manually</source>
       <translation>手动调整</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3513"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3558"/>
       <source>Width</source>
       <translation>宽</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3544"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3589"/>
       <source>Height</source>
       <translation>高</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3586"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3631"/>
       <source>Shader Loading Screen</source>
       <translation>着色器加载界面</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3592"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3637"/>
       <source>Allow custom background</source>
       <translation>允许自定义背景</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3599"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3644"/>
       <source>Background darkening:</source>
       <translation>背景暗化：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3613"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3658"/>
       <source>Background blur:</source>
       <translation>背景模糊：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3646"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3691"/>
       <source>Game Window Title</source>
       <translation>游戏窗口标题</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3664"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3709"/>
       <source>Reset the game window title to default</source>
       <translation>重置游戏窗口标题为默认值</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3674"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3719"/>
       <source>Edit the game window title</source>
       <translation>编辑游戏窗口标题</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3677"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3722"/>
       <source>Edit</source>
       <translation>编辑</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3693"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3738"/>
       <source>Performance Overlay</source>
       <translation>性能叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3699"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3744"/>
       <source>Enable performance overlay</source>
       <translation>启用性能叠加层</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3706"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3751"/>
       <source>Show framerate graph</source>
       <translation>显示帧率</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3713"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3758"/>
       <source>Show frametime graph</source>
       <translation>显示帧时间</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3735"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3780"/>
       <source>Detail Level:</source>
       <translation>详细级别:</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3763"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3808"/>
       <source>Position:</source>
       <translation>位置:</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3776"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3821"/>
       <source>Horizontal Margin:</source>
       <translation>水平边距：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3785"/>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3813"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3830"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3858"/>
       <source>Centered</source>
       <translation>居中</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3804"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3849"/>
       <source>Vertical Margin:</source>
       <translation>垂直边距：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3832"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3877"/>
       <source>Use Window Space</source>
       <translation>使用窗口空间</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3854"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3899"/>
       <source>Update Interval:</source>
       <translation>更新间隔：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3892"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3937"/>
       <source>Font Size: </source>
       <translation>字体大小：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3924"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3969"/>
       <source>Opacity:</source>
       <translation>不透明度：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3953"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3998"/>
       <source>Framerate datapoints:</source>
       <translation>帧速率取样点：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="3982"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4027"/>
       <source>Frametime datapoints:</source>
       <translation>帧时间取样点：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4043"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4088"/>
       <source>GUI</source>
       <translation>界面</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4083"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4128"/>
       <source>UI Stylesheets</source>
       <translation>UI 风格</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4092"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4137"/>
       <source>Apply</source>
       <translation>应用</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4102"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4147"/>
       <source>UI Colors</source>
       <translation>UI 颜色</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4120"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4165"/>
       <source>Use custom UI Colors</source>
       <translation>使用自定义 UI颜色</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4127"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4172"/>
       <source>Gamelist icons</source>
       <translation>游戏列表图标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4134"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4179"/>
       <source>Save manager icons</source>
       <translation>存档管理器图标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4141"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4186"/>
       <source>Trophy manager icons</source>
       <translation>奖杯管理器图标</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4171"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4216"/>
       <source>Log</source>
       <translation>日志</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4198"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4243"/>
       <source>Maximum log blocks (0 = no limit)</source>
       <translation>最大 Log 块数 (0表示无限制)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4233"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4278"/>
       <source>Maximum TTY blocks (0 = no limit)</source>
       <translation>最大 TTY 块 (0 表示无限制)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4253"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4298"/>
       <source>Pad Input</source>
       <translation>控制器输入</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4259"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4304"/>
       <source>Enable Pad Navigation</source>
       <translation>启用控制器导航</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4266"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4311"/>
       <source>Allow Global Pad Navigation</source>
       <translation>允许全局控制器导航</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4297"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4342"/>
       <source>GUI: 0%</source>
       <translation>GUI: 0%</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4346"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4391"/>
       <source>UI Options</source>
       <translation>UI 选项</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4352"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4397"/>
       <source>Show Welcome Screen</source>
       <translation>显示欢迎屏幕</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4359"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4404"/>
       <source>Show Exit Game Confirmation</source>
       <translation>显示退出游戏确认提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4366"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4411"/>
       <source>Show PKG/PUP Installation Result</source>
       <translation>显示 PKG/PUP 安装结果</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4373"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4418"/>
       <source>Show Obsolete Settings Dialog</source>
       <translation>显示过时设置提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4380"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4425"/>
       <source>Show Duplicate Buttons Dialog</source>
       <translation>显示重复按键提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4387"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4432"/>
       <source>Show Restart Dialog</source>
       <translation>显示重启提示</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4413"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4458"/>
       <source>Check for updates on startup</source>
       <translation>启动时检查更新</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4425"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4470"/>
       <source>Discord</source>
       <translation>Discord</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4431"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4476"/>
       <source>Use Discord Rich Presence</source>
       <translation>使用 Discord Rich Presence</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4438"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4483"/>
       <source>Discord Status:</source>
       <translation>Discord状态：</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4461"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4506"/>
       <source>Installation ID</source>
       <translation>安装ID</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4467"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4512"/>
       <source>UUID-placeholder</source>
       <translation>UUID-占位符</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4477"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4522"/>
       <source>Create new ID</source>
       <translation>创建新ID</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4512"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4557"/>
       <source>Debug</source>
       <translation>调试</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4562"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4607"/>
       <source>Debug Output</source>
       <translation>Debug 输出</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4569"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4614"/>
       <source>Debug Overlay</source>
       <translation>Debug 覆盖</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4576"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4621"/>
       <source>Disable Asynchronous Memory Manager</source>
       <translation>禁用异步内存管理器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4583"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4628"/>
       <source>Disable FIFO Reordering</source>
       <translation>禁用FIFO重新排序</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4590"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4635"/>
       <source>Disable Hardware Blending</source>
       <translation>关闭硬件混合</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4597"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4642"/>
       <source>Disable Hardware ColorSpace Remapping</source>
       <translation>禁用硬件色彩空间重映射</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4604"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4649"/>
       <source>Disable On-Disk Shader Cache</source>
       <translation>禁用硬盘着色器缓存</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4611"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4656"/>
       <source>Disable Video Output</source>
       <translation>禁用视频输出</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4618"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4663"/>
       <source>Disable Vulkan Memory Allocator</source>
       <translation>禁用Vulkan内存分配器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4625"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4670"/>
       <source>Disable ZCull Occlusion Queries</source>
       <translation>禁用ZCull遮挡查询</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4632"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4677"/>
       <source>Force CPU Blit Emulation</source>
       <translation>强制 CPU 纹理平移 (Blit)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4639"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4684"/>
       <source>Force GPU Texture Scaling</source>
       <translation>强制 GPU 纹理缩放</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4646"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4691"/>
       <source>Log Shader Programs</source>
       <translation>Log着色器程序</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4656"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4701"/>
       <source>Renderdoc Compatibility Mode</source>
       <translation>Renderdoc 兼容模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4663"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4708"/>
       <source>Render Native User Interface</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4670"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4715"/>
       <source>Strict Texture Flushing</source>
       <translation>严格纹理刷新</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4677"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4722"/>
       <source>Use High Precision Z-Buffer</source>
       <translation>使用高精度Z-Buffer</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4709"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4754"/>
       <source>Automatically start games after boot</source>
       <translation>启动后自动开始游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4716"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4761"/>
       <source>Enable performance report</source>
       <translation>启用性能报告</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4723"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4768"/>
       <source>Enable SPU Events Busy Loop</source>
       <translation>启用 SPU 事件忙循环</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4730"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4775"/>
       <source>Hook static functions</source>
       <translation>钩接静态函数</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4737"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4782"/>
       <source>MFC Debug</source>
       <translation>
 MFC 调试</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4744"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4789"/>
       <source>PPU Debug</source>
       <translation>PPU 调试</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4751"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4796"/>
       <source>PPU Set DAZ and FTZ</source>
       <translation>PPU 设置 DAZ 和 FTZ</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4758"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4803"/>
       <source>SPU Debug</source>
       <translation>SPU 调试</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4765"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4810"/>
       <source>SPU Profiler</source>
       <translation>SPU性能分析器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4788"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4833"/>
       <source>CPU Accuracy</source>
       <translation>CPU 精确度</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4794"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4839"/>
       <source>Accurate PPU/SPU Cache Line Stores</source>
       <translation>精确的 PPU/SPU 缓存线存储</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4801"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4846"/>
       <source>Accurate PPU Float Condition Control</source>
       <translation>精确的PPU浮点条件控制</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4808"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4853"/>
       <source>Accurate PPU Saturation Bit</source>
       <translation>精确的PPU饱和位</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4815"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4860"/>
       <source>Accurate PPU Non-Java Mode</source>
       <translation>精确的PPU非Java模式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4822"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4867"/>
       <source>Accurate PPU Vector NaN Handling</source>
       <translation>精确的PPU NaN矢量处理</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4866"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4911"/>
       <source>Accurate PPU 128 Reservations</source>
       <translation>准确的PPU 128预留</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4878"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4923"/>
       <source>PPU Thread Count</source>
       <translation>PPU 线程计数</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4890"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4935"/>
       <source>LOD Bias Offset</source>
       <translation>LOD Bias 偏移</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4919"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4964"/>
       <source>Vulkan Queue Scheduler</source>
       <translation>Vulkan队列调度器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4931"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4976"/>
       <source>Framebuffer Aliasing Heuristic Bias</source>
       <translation>帧缓冲别名启发式偏差</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4943"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4988"/>
       <source>Log Levels</source>
       <translation>日志级别</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4965"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="5010"/>
       <source>Debug Overlay For Pad Input</source>
       <translation>调试覆盖层 - 手柄输入</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="4972"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="5017"/>
       <source>Debug Overlay For Mouse Input</source>
       <translation>调试叠加层 - 鼠标输入</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="5052"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="5097"/>
       <source>Point your mouse at an option to display a description in here.
 
 
@@ -18962,202 +19026,208 @@ Each option heavily depends on the game and on your CPU, it&apos;s recommended t
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1137"/>
+      <source>Voice Chat Microphone: %0 %</source>
+      <comment>Voice chat microphone volume</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1140"/>
       <source>Audio Buffer Duration: %0 ms</source>
       <comment>Audio buffer duration</comment>
       <translation>音频缓冲持续时间：%0 ms</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1140"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1143"/>
       <source>Time Stretching Threshold: %0 %</source>
       <comment>Time stretching threshold</comment>
       <translation>时间延展阈值：%0 %</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1161"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1164"/>
       <source>None</source>
       <comment>Camera Device</comment>
       <translation>无</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1162"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1165"/>
       <source>Default</source>
       <comment>Camera Device</comment>
       <translation>默认</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1338"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1341"/>
       <source>dd MMM yyyy HH:mm</source>
       <translation>dd MMM yyyy HH:mm</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1347"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1350"/>
       <source>Maximum size: %0 MB</source>
       <comment>Maximum cache size</comment>
       <translation>最大体积：%0 MB</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1488"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1494"/>
       <source>Unlimited (Default)</source>
       <comment>Max SPURS threads</comment>
       <translation>无限制 (默认)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1509"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1515"/>
       <source>%0 Hz</source>
       <comment>VBlank rate</comment>
       <translation>%0 Hz</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1525"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1531"/>
       <source>%0 %</source>
       <comment>Clocks scale</comment>
       <translation>%0 %</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1592"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1598"/>
       <source>Do not touch libsysutil libs, development purposes only, will cause game crashes.</source>
       <translation>请勿修改libsysutil库，仅用于开发目的，可能会导致游戏崩溃。</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1599"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1605"/>
       <source>Search libraries</source>
       <comment>Library search box</comment>
       <translation>搜索库</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1710"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1716"/>
       <source>All (%1)</source>
       <comment>Max LLVM Compile Threads</comment>
       <translation>全部 (%1)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1713"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1719"/>
       <source>Auto</source>
       <comment>Max Shader Compile Threads</comment>
       <translation>自动</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1812"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1818"/>
       <source>Update Interval: %0 ms</source>
       <comment>Performance overlay update interval</comment>
       <translation>更新间隔：%0 ms</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1815"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1821"/>
       <source>Font Size: %0 px</source>
       <comment>Performance overlay font size</comment>
       <translation>字体大小：%0 px</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1818"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1824"/>
       <source>Opacity: %0 %</source>
       <comment>Performance overlay opacity</comment>
       <translation>透明度: %0 %</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1821"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1827"/>
       <source>Framerate datapoints: %0</source>
       <comment>Framerate graph datapoints</comment>
       <translation>帧速率取样点: %0</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1824"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1830"/>
       <source>Frametime datapoints: %0</source>
       <comment>Frametime graph datapoints</comment>
       <translation>帧时间取样点: %0</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1827"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1833"/>
       <source>Background darkening: %0 %</source>
       <comment>Shader load background darkening</comment>
       <translation>背景暗化：%0 %</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1830"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1836"/>
       <source>Background blur: %0 %</source>
       <comment>Shader load background blur</comment>
       <translation>背景模糊：%0 %</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1835"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1841"/>
       <source>%</source>
       <comment>Performance overlay margin x</comment>
       <translation>%</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1838"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1844"/>
       <source>%</source>
       <comment>Performance overlay margin y</comment>
       <translation>%</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1954"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1960"/>
       <source>My Game</source>
       <comment>Game window title</comment>
       <translation>我的游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1989"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1995"/>
       <source>GPU Model</source>
       <comment>Game window title</comment>
       <translation>GPU 型号</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1990"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1996"/>
       <source>CPU Model</source>
       <comment>Game window title</comment>
       <translation>CPU 型号</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1991"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1997"/>
       <source>Thread Count</source>
       <comment>Game window title</comment>
       <translation>线程计数</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1992"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1998"/>
       <source>System Memory</source>
       <comment>Game window title</comment>
       <translation>系统内存</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1993"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1999"/>
       <source>Framerate</source>
       <comment>Game window title</comment>
       <translation>帧率</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1994"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2000"/>
       <source>Renderer</source>
       <comment>Game window title</comment>
       <translation>渲染器</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1995"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2001"/>
       <source>Title</source>
       <comment>Game window title</comment>
       <translation>标题</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1996"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2002"/>
       <source>Title ID</source>
       <comment>Game window title</comment>
       <translation>标题ID</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1997"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2003"/>
       <source>RPCS3 Version</source>
       <comment>Game window title</comment>
       <translation>RPCS3 版本</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1998"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2004"/>
       <source>Architecture</source>
       <comment>Game window title</comment>
       <translation>架构</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2008"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2014"/>
       <source>Glossary:
 
 %0
@@ -19174,106 +19244,106 @@ Preview:
 %1</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2015"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2021"/>
       <source>Game Window Title Format</source>
       <comment>Game window title</comment>
       <translation>游戏窗口标题格式</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2083"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2089"/>
       <source>User Interface: %0 %</source>
       <comment>GUI volume</comment>
       <translation>用户界面: %0 %</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2114"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2120"/>
       <source>Error</source>
       <translation>错误</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2114"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2120"/>
       <source>Failed to create new installation ID!</source>
       <translation>创建新的安装ID失败！</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2175"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2181"/>
       <source>Yes</source>
       <comment>Updates</comment>
       <translation>是</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2176"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2182"/>
       <source>Background</source>
       <comment>Updates</comment>
       <translation>后台</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2177"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2183"/>
       <source>Automatic</source>
       <comment>Updates</comment>
       <translation>自动</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2178"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2184"/>
       <source>No</source>
       <comment>Updates</comment>
       <translation>否</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2253"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2259"/>
       <source>Choose gamelist icon color</source>
       <comment>Settings: color dialog</comment>
       <translation>选择游戏列表图标颜色</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2257"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2263"/>
       <source>Choose save manager icon color</source>
       <comment>Settings: color dialog</comment>
       <translation>选择存档管理器图标颜色</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2261"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2267"/>
       <source>Choose trophy manager icon color</source>
       <comment>Settings: color dialog</comment>
       <translation>选择奖杯管理器图标颜色</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2319"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2325"/>
       <source>Always Enabled</source>
       <comment>Accurate PPU 128 Reservations</comment>
       <translation>始终启用</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2320"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2326"/>
       <source>Disabled</source>
       <comment>Accurate PPU 128 Reservations</comment>
       <translation>禁用</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2424"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2430"/>
       <source>None</source>
       <comment>Stylesheets</comment>
       <translation>无</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2429"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2435"/>
       <source>Native (%0)</source>
       <comment>Stylesheets</comment>
       <translation>Native  (%0)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2432"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2438"/>
       <source>Default (Bright)</source>
       <comment>Stylesheets</comment>
       <translation>默认 (明亮)</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2488"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2494"/>
       <source>Remove obsolete settings?</source>
       <translation>删除过时的设置？</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2489"/>
+      <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="2495"/>
       <source>Your config file contains one or more obsolete entries.&lt;br&gt;Consider that a removal might render them invalid for other versions of RPCS3.&lt;br&gt;&lt;br&gt;Do you wish to let the program remove them for you now?&lt;br&gt;This change will only be final when you save the config.</source>
       <translation>当前配置文件包含一个或多个过时的条目。&lt;br&gt;请注意，删除这些条目可能导致其在 RPCS3 的其它版本中失效。&lt;br&gt;&lt;br&gt;是否希望程序现在删除过时条目？&lt;br&gt;此次更改只有在保存配置后生效。</translation>
     </message>
@@ -19299,131 +19369,136 @@ Preview:
   <context>
     <name>shortcut_settings</name>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="66"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="67"/>
       <source>Start</source>
       <translation>开始</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="67"/>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="80"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="68"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="81"/>
       <source>Stop/Exit Game</source>
       <translation>停止/退出游戏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="68"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="69"/>
       <source>Pause</source>
       <translation>暂停</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="69"/>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="86"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="70"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="87"/>
       <source>Restart</source>
       <translation>重新启动</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="70"/>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="73"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="71"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="74"/>
       <source>Toggle Fullscreen</source>
       <translation>切换全屏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="71"/>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="74"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="72"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="75"/>
       <source>Exit Fullscreen</source>
       <translation>退出全屏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="72"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="73"/>
       <source>Refresh</source>
       <translation>刷新</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="75"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="76"/>
       <source>Add Log Mark</source>
       <translation>添加日志标记</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="76"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="77"/>
       <source>Mouse lock</source>
       <translation>鼠标锁定</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="77"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="78"/>
       <source>Start/Stop Recording</source>
       <translation>开始/停止录制</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="78"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="79"/>
       <source>Screenshot</source>
       <translation>截屏</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="79"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="80"/>
       <source>Pause/Play</source>
       <translation>暂停/开始</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="81"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="82"/>
       <source>Savestate</source>
       <translation>保存状态</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="82"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="83"/>
       <source>Savestate 1</source>
       <translation>即时存档 1</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="83"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="84"/>
       <source>Savestate 2</source>
       <translation>即时存档 2</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="84"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="85"/>
       <source>Savestate 3</source>
       <translation>即时存档 3</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="85"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="86"/>
       <source>Savestate 4</source>
       <translation>即时存档 4</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="87"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="88"/>
       <source>RSX Capture</source>
       <translation>RSX 捕获</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="88"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="89"/>
       <source>Toggle Framelimit</source>
       <translation>开/关帧率限制</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="89"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="90"/>
       <source>Toggle Keyboard</source>
       <translation>切换键盘</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="90"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="91"/>
       <source>Open Home Menu</source>
       <translation>打开主菜单</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="91"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="92"/>
       <source>Mute/Unmute Audio</source>
       <translation>静音/取消静音音频</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="92"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="93"/>
       <source>Volume Up</source>
       <translation>音量增加</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="93"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="94"/>
       <source>Volume Down</source>
       <translation>音量减小</translation>
     </message>
     <message>
-      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="94"/>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="95"/>
+      <source>Mute/Unmute Voice Chat Microphone</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="96"/>
       <source>Toggle Mouse-based Gyro</source>
       <translation>切换基于鼠标的陀螺仪</translation>
     </message>
