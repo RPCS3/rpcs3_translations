@@ -10194,31 +10194,31 @@ Assunto:</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="237"/>
       <source>Voice Chat</source>
-      <translation type="unfinished"/>
+      <translation>Chat de voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="238"/>
       <source>Enable Voice Chat</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Ativar chat de voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="239"/>
       <source>Microphone Volume</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Volume do microfone</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="240"/>
       <source>Mute %0</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Silenciar %0</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="241"/>
       <source>No other players in the voice chat</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Não há mais ninguém no chat de voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="242"/>
@@ -10880,13 +10880,13 @@ Assunto:</translation>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="358"/>
       <source>Voice chat microphone muted</source>
       <comment>Audio</comment>
-      <translation type="unfinished"/>
+      <translation>Microfone do chat de voz desativado</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="359"/>
       <source>Voice chat microphone unmuted</source>
       <comment>Audio</comment>
-      <translation type="unfinished"/>
+      <translation>Microfone do chat de voz ativo</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="360"/>
@@ -17799,7 +17799,7 @@ Para confirmar, insere o teu nome de utilizador em baixo e clica em &quot;Sim&qu
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1306"/>
       <source>Voice Chat Microphone: 0%</source>
-      <translation type="unfinished"/>
+      <translation>Microfone do chat de voz: 0%</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1352"/>
@@ -18110,7 +18110,7 @@ Para confirmar, insere o teu nome de utilizador em baixo e clica em &quot;Sim&qu
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2500"/>
       <source>Enable Voice Chat</source>
-      <translation type="unfinished"/>
+      <translation>Ativar chat de voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2549"/>
@@ -19129,7 +19129,7 @@ Cada opção depende fortemente do jogo e da CPU, sendo recomendado testar cada 
       <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1137"/>
       <source>Voice Chat Microphone: %0 %</source>
       <comment>Voice chat microphone volume</comment>
-      <translation type="unfinished"/>
+      <translation>Microfone do chat de voz: %0 %</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1140"/>
@@ -19596,7 +19596,7 @@ Pré-visualização:
     <message>
       <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="95"/>
       <source>Mute/Unmute Voice Chat Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Desativar/Repor microfone do chat de voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="96"/>
