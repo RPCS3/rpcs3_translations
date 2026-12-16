@@ -1152,7 +1152,8 @@ Valores acima de 100% podem reduzir a qualidade do áudio.</translation>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="77"/>
       <source>Controls the volume of your microphone as heard by other players in voice chat.
 Values above 100% might cause clipping.</source>
-      <translation type="unfinished"/>
+      <translation>Controla o volume do seu microfone, conforme ouvido por outros jogadores no bate-papo por voz.
+Valores acima de 100% podem causar distorção.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="78"/>
@@ -2407,7 +2408,9 @@ Afeta apenas jogos que suportam o recurso de Clãs.</translation>
       <source>Enable in-game voice chat with other players over RPCN.
 Your microphone is taken from the Audio tab. Without a microphone you can still hear other players.
 Only affects games supporting voice chat. Players can be muted in the home menu.</source>
-      <translation type="unfinished"/>
+      <translation>Ativa o bate-papo por voz dentro do jogo com outros jogadores via RPCN.
+O microfone utilizado é o definido na aba Áudio. Mesmo sem um microfone, você ainda poderá ouvir os outros jogadores.
+Isso se aplica apenas a jogos que oferecem suporte a bate-papo por voz. É possível silenciar jogadores no menu principal.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="287"/>
@@ -10157,31 +10160,31 @@ Assunto:</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="237"/>
       <source>Voice Chat</source>
-      <translation type="unfinished"/>
+      <translation>Bate-Papo por Voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="238"/>
       <source>Enable Voice Chat</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Habilitar Bate-Papo por Voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="239"/>
       <source>Microphone Volume</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Volume do Microfone</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="240"/>
       <source>Mute %0</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Silenciar %0</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="241"/>
       <source>No other players in the voice chat</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Nenhum outro jogador no bate-papo por voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="242"/>
@@ -10843,13 +10846,13 @@ Assunto:</translation>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="358"/>
       <source>Voice chat microphone muted</source>
       <comment>Audio</comment>
-      <translation type="unfinished"/>
+      <translation>Bate-papo por voz silenciado</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="359"/>
       <source>Voice chat microphone unmuted</source>
       <comment>Audio</comment>
-      <translation type="unfinished"/>
+      <translation>Microfone do bate-papo por voz reativado</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="360"/>
@@ -17752,7 +17755,7 @@ Para confirmar, digite seu nome de usuário abaixo e clique em &quot;Sim&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1306"/>
       <source>Voice Chat Microphone: 0%</source>
-      <translation type="unfinished"/>
+      <translation>Microfone do Bate-Papo por Voz: 0%</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="1352"/>
@@ -18063,7 +18066,7 @@ Para confirmar, digite seu nome de usuário abaixo e clique em &quot;Sim&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2500"/>
       <source>Enable Voice Chat</source>
-      <translation type="unfinished"/>
+      <translation>Habilitar Bate-Papo por Voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2549"/>
@@ -19083,7 +19086,7 @@ Cada opção depende muito do jogo e da sua CPU; recomenda-se testar cada opçã
       <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1137"/>
       <source>Voice Chat Microphone: %0 %</source>
       <comment>Voice chat microphone volume</comment>
-      <translation type="unfinished"/>
+      <translation>Microfone do Bate-Papo por Voz: %0 %</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.cpp" line="1140"/>
@@ -19551,7 +19554,7 @@ Pré-visualização:
     <message>
       <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="95"/>
       <source>Mute/Unmute Voice Chat Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Silenciar/Reativar Microfone do Bate-Papo por Voz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/shortcut_settings.cpp" line="96"/>
