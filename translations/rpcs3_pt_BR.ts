@@ -17547,7 +17547,7 @@ Para confirmar, digite seu nome de usuário abaixo e clique em &quot;Sim&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="469"/>
       <source>Anti-Aliasing (MSAA)</source>
-      <translation>Antisserrilhamento (MSAA)</translation>
+      <translation>Antisserrilhado (MSAA)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="499"/>
