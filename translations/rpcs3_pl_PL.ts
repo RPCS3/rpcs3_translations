@@ -770,12 +770,12 @@ Pokrętło CCW</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/qt_utils.cpp" line="670"/>
       <source>Unknown error.</source>
-      <translation type="unfinished"/>
+      <translation>Nieznany błąd.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/qt_utils.cpp" line="680"/>
       <source>Booting failed: %1 %2</source>
-      <translation type="unfinished"/>
+      <translation>Uruchamianie nie powiodło się: %1 %2</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/rpcn_settings_dialog.cpp" line="86"/>
@@ -2949,7 +2949,7 @@ Wymagane jest ponowne uruchomienie gry, aby zastosować zmiany. Możesz włączy
     <message>
       <location filename="./rpcs3/rpcs3qt/avatar_selection_dialog.cpp" line="61"/>
       <source>&amp;Select</source>
-      <translation type="unfinished"/>
+      <translation>&amp;Wybierz</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/avatar_selection_dialog.cpp" line="64"/>
@@ -2965,7 +2965,8 @@ Wymagane jest ponowne uruchomienie gry, aby zastosować zmiany. Możesz włączy
       <location filename="./rpcs3/rpcs3qt/avatar_selection_dialog.cpp" line="227"/>
       <source>Current avatar:
 %0</source>
-      <translation type="unfinished"/>
+      <translation>Aktualny awatar:
+%0</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/avatar_selection_dialog.cpp" line="235"/>
@@ -2975,7 +2976,7 @@ Wymagane jest ponowne uruchomienie gry, aby zastosować zmiany. Możesz włączy
     <message>
       <location filename="./rpcs3/rpcs3qt/avatar_selection_dialog.cpp" line="243"/>
       <source>Loading avatars... %0 / %1</source>
-      <translation type="unfinished"/>
+      <translation>Ładowanie awatarów... %0 / %1</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/avatar_selection_dialog.cpp" line="247"/>
@@ -4496,7 +4497,7 @@ Ta zmiana będzie zakończona tylko wtedy, gdy zapiszesz konfigurację.</transla
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1216"/>
       <source>OpenXR (VR Controllers)</source>
       <comment>Move handler</comment>
-      <translation type="unfinished"/>
+      <translation>OpenXR (Kontrolery VR)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/emu_settings.cpp" line="1219"/>
@@ -6319,12 +6320,12 @@ Hash calculation failed!</source>
     <message>
       <location filename="./rpcs3/rpcs3qt/game_list_actions.cpp" line="620"/>
       <source>ISO</source>
-      <translation type="unfinished"/>
+      <translation>ISO</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/game_list_actions.cpp" line="620"/>
       <source>Folder</source>
-      <translation type="unfinished"/>
+      <translation>Folder</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/game_list_actions.cpp" line="636"/>
@@ -6477,7 +6478,7 @@ Its %Ln game(s) will no longer be assigned to any collection.</source>
     <message>
       <location filename="./rpcs3/rpcs3qt/game_list_actions.cpp" line="996"/>
       <source>Collection name:</source>
-      <translation type="unfinished"/>
+      <translation>Nazwa kolekcji:</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/game_list_actions.cpp" line="1020"/>
@@ -8853,7 +8854,7 @@ Please wait...</source>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="56"/>
       <source>Hold to skip</source>
       <comment>Message Dialog</comment>
-      <translation type="unfinished"/>
+      <translation>Przytrzymaj, aby pominąć</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="57"/>
@@ -10093,31 +10094,31 @@ Temat:</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="237"/>
       <source>Voice Chat</source>
-      <translation type="unfinished"/>
+      <translation>Czat głosowy</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="238"/>
       <source>Enable Voice Chat</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Włącz czat głosowy</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="239"/>
       <source>Microphone Volume</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Głośność mikrofonu</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="240"/>
       <source>Mute %0</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Wycisz %0</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="241"/>
       <source>No other players in the voice chat</source>
       <comment>Voice Chat</comment>
-      <translation type="unfinished"/>
+      <translation>Brak innych graczy na czacie głosowym</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="242"/>
@@ -10720,22 +10721,22 @@ Temat:</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="347"/>
       <source>Sync trophies</source>
-      <translation type="unfinished"/>
+      <translation>Synchronizuj trofea</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="348"/>
       <source>Syncing...</source>
-      <translation type="unfinished"/>
+      <translation>Synchronizowanie...</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="349"/>
       <source>Synced!</source>
-      <translation type="unfinished"/>
+      <translation>Zsynchronizowano!</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="350"/>
       <source>Sync failed</source>
-      <translation type="unfinished"/>
+      <translation>Synchronizacja nieudana</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="351"/>
@@ -10920,7 +10921,7 @@ Temat:</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="386"/>
       <source>Games</source>
-      <translation type="unfinished"/>
+      <translation>Gry</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/localized_emu.h" line="387"/>
@@ -14505,7 +14506,7 @@ Wybraną konfiguracją jest teraz &apos;%1&apos;.</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2434"/>
       <source>OpenXR</source>
-      <translation type="unfinished"/>
+      <translation>OpenXR</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2437"/>
@@ -14560,22 +14561,22 @@ Wybraną konfiguracją jest teraz &apos;%1&apos;.</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2467"/>
       <source>OpenXR Controllers (both hands)</source>
-      <translation type="unfinished"/>
+      <translation>OpenXR Kontrolery (obie dłonie)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2468"/>
       <source>OpenXR Left Controller</source>
-      <translation type="unfinished"/>
+      <translation>OpenXR Lewy Kontroler</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2469"/>
       <source>OpenXR Right Controller</source>
-      <translation type="unfinished"/>
+      <translation>OpenXR Prawy Kontroler</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2470"/>
       <source>OpenXR #%0</source>
-      <translation type="unfinished"/>
+      <translation>OpenXR #%0</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/pad_settings_dialog.cpp" line="2475"/>
@@ -15565,12 +15566,12 @@ The sphere may be too bright. Try to reduce the brightness of the sphere or move
     <message>
       <location filename="./rpcs3/rpcs3qt/ps_move_tracker_dialog.cpp" line="966"/>
       <source>%0: H=%1 S=%2 V=%3</source>
-      <translation type="unfinished"/>
+      <translation>%0: H=%1 S=%2 V=%3</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/ps_move_tracker_dialog.cpp" line="971"/>
       <source>%0: -</source>
-      <translation type="unfinished"/>
+      <translation>%0: -</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/ps_move_tracker_dialog.cpp" line="982"/>
@@ -17904,12 +17905,12 @@ Aby potwierdzić, wpisz nazwę użytkownika poniżej i kliknij &quot;Tak&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2241"/>
       <source>HDD Model Name</source>
-      <translation type="unfinished"/>
+      <translation>Nazwa modelu HDD</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2260"/>
       <source>HDD Serial Number</source>
-      <translation type="unfinished"/>
+      <translation>Numer seryjny HDD</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2317"/>
@@ -17974,7 +17975,7 @@ Aby potwierdzić, wpisz nazwę użytkownika poniżej i kliknij &quot;Tak&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2500"/>
       <source>Enable Voice Chat</source>
-      <translation type="unfinished"/>
+      <translation>Włącz czat głosowy</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2549"/>
@@ -18090,7 +18091,7 @@ Aby potwierdzić, wpisz nazwę użytkownika poniżej i kliknij &quot;Tak&quot;.
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2788"/>
       <source>0 µs</source>
-      <translation type="unfinished"/>
+      <translation>0 µs</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/settings_dialog.ui" line="2816"/>
@@ -19876,7 +19877,7 @@ Skontaktuj się z deweloperem.</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/trophy_manager_dialog.cpp" line="235"/>
       <source> px</source>
-      <translation type="unfinished"/>
+      <translation> px</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/trophy_manager_dialog.cpp" line="236"/>
@@ -19886,7 +19887,7 @@ Skontaktuj się z deweloperem.</translation>
     <message>
       <location filename="./rpcs3/rpcs3qt/trophy_manager_dialog.cpp" line="239"/>
       <source>Filters</source>
-      <translation type="unfinished"/>
+      <translation>Filtry</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/trophy_manager_dialog.cpp" line="250"/>
@@ -20518,7 +20519,7 @@ Failed games:
       <location filename="./rpcs3/rpcs3qt/trophy_manager_dialog.cpp" line="2003"/>
       <location filename="./rpcs3/rpcs3qt/trophy_manager_dialog.cpp" line="2009"/>
       <source>Group %1</source>
-      <translation type="unfinished"/>
+      <translation>Grupa %1</translation>
     </message>
   </context>
   <context>
@@ -21086,7 +21087,7 @@ W przeciwnym razie dalsze dyskusje i wsparcie można znaleźć na naszym %3 lub 
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.ui" line="75"/>
       <source>0x0000</source>
-      <translation type="unfinished"/>
+      <translation>0x0000</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.ui" line="82"/>
@@ -21164,17 +21165,17 @@ W przeciwnym razie dalsze dyskusje i wsparcie można znaleźć na naszym %3 lub 
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="52"/>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="162"/>
       <source>B</source>
-      <translation type="unfinished"/>
+      <translation>B</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="53"/>
       <source>Plus (+)</source>
-      <translation type="unfinished"/>
+      <translation>Plus (+)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="54"/>
       <source>Minus (-)</source>
-      <translation type="unfinished"/>
+      <translation>Minus (-)</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="55"/>
@@ -21192,7 +21193,7 @@ W przeciwnym razie dalsze dyskusje i wsparcie można znaleźć na naszym %3 lub 
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="57"/>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="160"/>
       <source>2</source>
-      <translation type="unfinished"/>
+      <translation>2</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="58"/>
@@ -21249,12 +21250,12 @@ W przeciwnym razie dalsze dyskusje i wsparcie można znaleźć na naszym %3 lub 
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="159"/>
       <source>Plus</source>
-      <translation type="unfinished"/>
+      <translation>Plus</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="164"/>
       <source>Minus</source>
-      <translation type="unfinished"/>
+      <translation>Minus</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="221"/>
@@ -21275,7 +21276,7 @@ W przeciwnym razie dalsze dyskusje i wsparcie można znaleźć na naszym %3 lub 
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="260"/>
       <location filename="./rpcs3/rpcs3qt/wiimote_settings_dialog.cpp" line="280"/>
       <source>Wiimote #%1</source>
-      <translation type="unfinished"/>
+      <translation>Wiimote #%1</translation>
     </message>
   </context>
 </TS>

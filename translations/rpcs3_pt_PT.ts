@@ -1165,7 +1165,8 @@ Valores superiores a 100% podem reduzir a qualidade do áudio.</translation>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="77"/>
       <source>Controls the volume of your microphone as heard by other players in voice chat.
 Values above 100% might cause clipping.</source>
-      <translation type="unfinished"/>
+      <translation>Controla o volume ouvido por outros jogadores do teu microfone.
+Valores acima de 100% podem cortar o som.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="78"/>
@@ -1798,7 +1799,7 @@ Pode afetar as capturas de ecrã.</translation>
 While most games pause themselves while the home menu is shown, some do not.
 In that case it can be helpful to pause the emulation whenever the home menu is open.</source>
       <translation>Quando ativado, ao abrir o menu home, a emulação é pausada.
-A maioria dos jogos pausa automaticamente quando o menu home é mostrado, no entanto, alguns não.
+A maioria dos jogos pausa automaticamente quando o menu Home é mostrado, no entanto, alguns não.
 Neste caso, pode ser uma opção útil para pausar a emulação sempre que o menu home for aberto.</translation>
     </message>
     <message>
@@ -2437,7 +2438,10 @@ Apenas afeta jogos que suportem a funcionalidade Clans.</translation>
       <source>Enable in-game voice chat with other players over RPCN.
 Your microphone is taken from the Audio tab. Without a microphone you can still hear other players.
 Only affects games supporting voice chat. Players can be muted in the home menu.</source>
-      <translation type="unfinished"/>
+      <translation>Ativa o chat de voz com outros jogadores através da rede RPCN.
+O teu microfone é escolhido a partir do separador Áudio. Mesmo sem microfone consegues ouvir outros jogadores.
+Apenas afeta jogos que suportem o chat de voz.
+Podes silenciar jogadores no menu Home.</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/tooltips.h" line="287"/>
