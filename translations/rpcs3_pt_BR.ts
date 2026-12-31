@@ -15060,7 +15060,7 @@ Log:
     <message>
       <location filename="./rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1052"/>
       <source>None of the found %0 patches were imported.%1</source>
-      <translation>Nenhum das %0 correções encontradas foram importadas.%1</translation>
+      <translation>Nenhuma das %0 correções encontradas foi importada.%1</translation>
     </message>
     <message>
       <location filename="./rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1057"/>
